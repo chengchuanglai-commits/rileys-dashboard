@@ -1170,30 +1170,30 @@
       "actual_position_usd": 456.75,
       "entry_commission": 1.0,
       "max_hold_date": "2026-07-13",
-      "day1_open": 65.33,
+      "day1_open": 64.75,
       "daily_prices": {
         "2026-07-10": {
-          "open": 65.33,
-          "high": 66.2,
-          "low": 65.31,
-          "close": 65.92,
-          "pnl_pct": -1.03
+          "open": 64.75,
+          "high": 65.61,
+          "low": 64.73,
+          "close": 65.34,
+          "pnl_pct": -0.14
         },
         "2026-07-13": {
-          "open": 65.87,
-          "high": 66.52,
-          "low": 65.63,
-          "close": 66.11,
-          "pnl_pct": -1.32
+          "open": 65.29,
+          "high": 65.93,
+          "low": 65.04,
+          "close": 65.52,
+          "pnl_pct": -0.41
         }
       },
       "close_date": "2026-07-13",
-      "close_price": 66.11,
-      "final_pnl_pct": -1.32,
+      "close_price": 65.52,
+      "final_pnl_pct": -0.41,
       "close_reason": "max_hold",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": -2.87,
+      "realized_pnl_usd": -0.89,
       "position_usd": 217.08
     },
     {
@@ -1231,7 +1231,7 @@
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": 2.24,
-      "position_usd": 217.02
+      "position_usd": 217.21
     },
     {
       "ticker": "TCBK",
@@ -1268,7 +1268,7 @@
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -2.56,
-      "position_usd": 217.02
+      "position_usd": 217.21
     },
     {
       "ticker": "STRS",
@@ -1305,7 +1305,7 @@
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": 2.69,
-      "position_usd": 217.02
+      "position_usd": 217.21
     },
     {
       "ticker": "SMPL",
@@ -1341,8 +1341,8 @@
       "close_reason": "max_hold",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": 22.33,
-      "position_usd": 217.24
+      "realized_pnl_usd": 22.35,
+      "position_usd": 217.44
     }
   ],
   "_note": "c-H 变体:Plan H 出场(TP15/SL2/2天)+ 跳空过滤 1.5%(信号同 c)",
@@ -1350,12 +1350,12 @@
     "total_trades": 38,
     "win_trades": 20,
     "win_rate": 52.6,
-    "total_realized_pnl_usd": 194.86,
+    "total_realized_pnl_usd": 196.86,
     "open_unrealized_pnl_usd": 0.47,
-    "portfolio_value": 2195.33,
+    "portfolio_value": 2197.33,
     "total_commission_usd": 76.0,
     "skipped_gap": 13,
     "skipped_zero_shares": 1,
-    "updated_at": "2026-11-27"
+    "updated_at": "2026-12-01"
   }
 }
