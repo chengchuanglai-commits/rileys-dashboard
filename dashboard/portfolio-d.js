@@ -933,20 +933,20 @@ window.PORTFOLIO_D = {
       "max_hold_date": "2026-07-06",
       "daily_prices": {
         "2026-07-06": {
-          "open": 29.12,
-          "high": 29.6,
-          "low": 28.54,
-          "close": 28.75,
-          "pnl_pct": 3.65
+          "open": 28.9,
+          "high": 29.39,
+          "low": 28.33,
+          "close": 28.54,
+          "pnl_pct": 4.36
         }
       },
       "close_date": "2026-07-06",
-      "close_price": 28.75,
-      "final_pnl_pct": 3.65,
+      "close_price": 28.54,
+      "final_pnl_pct": 4.36,
       "close_reason": "max_hold",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": 15.43
+      "realized_pnl_usd": 18.82
     },
     {
       "ticker": "DGII",
@@ -1060,27 +1060,27 @@ window.PORTFOLIO_D = {
       "max_hold_date": "2026-07-07",
       "daily_prices": {
         "2026-07-06": {
-          "open": 29.12,
-          "high": 29.6,
-          "low": 28.54,
-          "close": 28.75,
-          "pnl_pct": 2.24
+          "open": 28.9,
+          "high": 29.39,
+          "low": 28.33,
+          "close": 28.54,
+          "pnl_pct": 2.96
         },
         "2026-07-07": {
-          "open": 28.99,
-          "high": 29.14,
-          "low": 28.41,
-          "close": 28.46,
-          "pnl_pct": 3.23
+          "open": 28.77,
+          "high": 28.93,
+          "low": 28.21,
+          "close": 28.25,
+          "pnl_pct": 3.94
         }
       },
       "close_date": "2026-07-07",
-      "close_price": 28.46,
-      "final_pnl_pct": 3.23,
+      "close_price": 28.25,
+      "final_pnl_pct": 3.94,
       "close_reason": "max_hold",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": 14.15
+      "realized_pnl_usd": 17.7
     },
     {
       "ticker": "LGND",
@@ -1134,27 +1134,27 @@ window.PORTFOLIO_D = {
       "max_hold_date": "2026-07-08",
       "daily_prices": {
         "2026-07-07": {
-          "open": 28.99,
-          "high": 29.14,
-          "low": 28.41,
-          "close": 28.46,
-          "pnl_pct": 3.23
+          "open": 28.77,
+          "high": 28.93,
+          "low": 28.21,
+          "close": 28.25,
+          "pnl_pct": 3.94
         },
         "2026-07-08": {
-          "open": 28.33,
-          "high": 28.33,
-          "low": 27.45,
-          "close": 27.85,
-          "pnl_pct": 5.3
+          "open": 28.12,
+          "high": 28.12,
+          "low": 27.25,
+          "close": 27.65,
+          "pnl_pct": 5.98
         }
       },
       "close_date": "2026-07-08",
-      "close_price": 27.85,
-      "final_pnl_pct": 5.3,
+      "close_price": 27.65,
+      "final_pnl_pct": 5.98,
       "close_reason": "max_hold",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": 24.5
+      "realized_pnl_usd": 27.9
     },
     {
       "ticker": "SKWD",
@@ -1245,27 +1245,27 @@ window.PORTFOLIO_D = {
       "max_hold_date": "2026-07-15",
       "daily_prices": {
         "2026-07-14": {
-          "open": 277.78,
-          "high": 280.7,
-          "low": 277.0,
-          "close": 278.28,
-          "pnl_pct": -0.83
+          "open": 257.02,
+          "high": 259.72,
+          "low": 256.3,
+          "close": 257.49,
+          "pnl_pct": 6.71
         },
         "2026-07-15": {
-          "open": 273.12,
-          "high": 278.86,
-          "low": 271.11,
-          "close": 273.17,
-          "pnl_pct": 1.03
+          "open": 252.71,
+          "high": 258.03,
+          "low": 250.85,
+          "close": 252.76,
+          "pnl_pct": 8.42
         }
       },
       "close_date": "2026-07-15",
-      "close_price": 273.17,
-      "final_pnl_pct": 1.03,
+      "close_price": 252.76,
+      "final_pnl_pct": 8.42,
       "close_reason": "max_hold",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": 0.84
+      "realized_pnl_usd": 21.24
     },
     {
       "ticker": "TCBK",
@@ -1399,19 +1399,19 @@ window.PORTFOLIO_D = {
           "close": 54.88,
           "pnl_pct": 0.22
         },
-        "2026-11-30": {
-          "close": 53.53,
-          "pnl_pct": 2.67
+        "2026-12-01": {
+          "close": 53.94,
+          "pnl_pct": 1.93
         }
       },
       "gap_checked": true,
-      "day1_open": 53.91,
-      "day1_gap_pct": -1.98,
-      "close_date": "2026-11-30",
-      "close_price": 53.53,
-      "final_pnl_pct": 2.67,
+      "day1_open": 53.18,
+      "day1_gap_pct": -3.31,
+      "close_date": "2026-12-01",
+      "close_price": 53.94,
+      "final_pnl_pct": 1.93,
       "close_reason": "max_hold",
-      "realized_pnl_usd": 13.36
+      "realized_pnl_usd": 9.64
     }
   ],
   "_note": "Plan D 模拟盘：TP +15% / SL -3% / 最大2交易日 / 不利跳空>1%过滤 / IBKR佣金$0.005/股min$1",
@@ -1419,10 +1419,10 @@ window.PORTFOLIO_D = {
     "total_trades": 40,
     "win_trades": 24,
     "win_rate": 60.0,
-    "total_realized_pnl_usd": 365.54,
+    "total_realized_pnl_usd": 392.56,
     "open_unrealized_pnl_usd": 0,
-    "portfolio_value": 2365.54,
+    "portfolio_value": 2392.56,
     "skipped_gap": 12,
-    "updated_at": "2026-12-01"
+    "updated_at": "2026-12-02"
   }
 };
