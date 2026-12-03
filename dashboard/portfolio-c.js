@@ -269,20 +269,20 @@ window.PORTFOLIO_C = {
       "take_profit": 343.98,
       "stop_loss": 305.76,
       "max_hold_date": "2026-06-12",
-      "day1_open": 317.99,
+      "day1_open": 317.48,
       "daily_prices": {
         "2026-06-08": {
-          "open": 317.99,
-          "high": 330.1,
-          "low": 314.44,
-          "close": 323.88,
-          "pnl_pct": 1.69
+          "open": 317.48,
+          "high": 329.57,
+          "low": 313.94,
+          "close": 323.36,
+          "pnl_pct": 1.53
         },
         "2026-06-09": {
-          "open": 334.91,
-          "high": 348.47,
-          "low": 305.47,
-          "close": 326.58,
+          "open": 334.37,
+          "high": 347.92,
+          "low": 304.98,
+          "close": 326.06,
           "pnl_pct": -4.0
         }
       },
@@ -1819,6 +1819,6 @@ window.PORTFOLIO_C = {
     "open_unrealized_pnl_usd": 0,
     "portfolio_value": 2212.4,
     "skipped_gap": 13,
-    "updated_at": "2026-12-02"
+    "updated_at": "2026-12-03"
   }
 };
