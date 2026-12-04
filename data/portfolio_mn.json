@@ -131,20 +131,20 @@
       "name": "Qualcomm Inc.",
       "action": "BUY",
       "signal_date": "2026-06-17",
-      "entry_price": 211.82,
+      "entry_price": 210.65,
       "allocated_usd": 500,
-      "shares": 2.3605,
+      "shares": 2.3736,
       "actual_position_usd": 500.0,
       "entry_commission": 1.0,
-      "take_profit": 243.59,
-      "stop_loss": 207.58,
+      "take_profit": 242.25,
+      "stop_loss": 206.44,
       "max_hold_date": "2026-06-19",
       "daily_prices": {
         "2026-06-18": {
-          "open": 219.52,
-          "high": 228.18,
-          "low": 213.57,
-          "close": 224.89,
+          "open": 218.3,
+          "high": 226.92,
+          "low": 212.39,
+          "close": 223.64,
           "pnl_pct": 6.17
         }
       },
@@ -6158,7 +6158,7 @@
     "total_commission_usd": 352.0,
     "skipped_gap": 72,
     "skipped_zero_shares": 0,
-    "skipped_no_cash": 258,
-    "updated_at": "2026-12-03"
+    "skipped_no_cash": 257,
+    "updated_at": "2026-12-04"
   }
 }

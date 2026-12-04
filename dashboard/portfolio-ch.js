@@ -1357,6 +1357,6 @@ window.PORTFOLIO_CH = {
     "total_commission_usd": 76.0,
     "skipped_gap": 13,
     "skipped_zero_shares": 1,
-    "updated_at": "2026-12-03"
+    "updated_at": "2026-12-04"
   }
 };
