@@ -6158,7 +6158,7 @@
     "total_commission_usd": 352.0,
     "skipped_gap": 72,
     "skipped_zero_shares": 0,
-    "skipped_no_cash": 256,
+    "skipped_no_cash": 257,
     "updated_at": "2026-12-08"
   }
 }

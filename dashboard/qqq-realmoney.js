@@ -34,27 +34,27 @@ window.QQQ_REALMONEY = {
         "shares": 1.0,
         "avg_price_usd": 721.46,
         "cost_usd": 721.46,
-        "now_usd": 644.16,
-        "value_usd": 644.16,
-        "pnl_usd": -77.3
+        "now_usd": 649.73,
+        "value_usd": 649.73,
+        "pnl_usd": -71.73
       },
       "QQQM": {
         "shares": 1,
         "avg_price_usd": 298.51,
         "cost_usd": 298.51,
-        "now_usd": 265.27,
-        "value_usd": 265.27,
-        "pnl_usd": -33.24
+        "now_usd": 267.53,
+        "value_usd": 267.53,
+        "pnl_usd": -30.98
       }
     },
     "cost_usd": 1019.97,
-    "value_usd": 909.43,
-    "pnl_usd": -110.54,
-    "pnl_pct": -10.84,
-    "usdcad": 1.4267,
-    "cost_cad_approx": 1455.19,
-    "value_cad_approx": 1297.48,
-    "pnl_cad_approx": -157.71,
-    "updated_at": "2026-12-08 02:50"
+    "value_usd": 917.26,
+    "pnl_usd": -102.71,
+    "pnl_pct": -10.07,
+    "usdcad": 1.4246,
+    "cost_cad_approx": 1453.05,
+    "value_cad_approx": 1306.73,
+    "pnl_cad_approx": -146.32,
+    "updated_at": "2026-12-08 23:58"
   }
 };
