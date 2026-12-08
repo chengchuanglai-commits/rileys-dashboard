@@ -943,28 +943,35 @@ window.PORTFOLIO_B = {
       "max_hold_date": "2026-06-26",
       "daily_prices": {
         "2026-06-22": {
-          "open": 35.77,
-          "high": 36.51,
-          "low": 35.77,
-          "close": 36.36,
-          "pnl_pct": -0.19
+          "open": 35.38,
+          "high": 36.11,
+          "low": 35.38,
+          "close": 35.96,
+          "pnl_pct": 0.91
         },
         "2026-06-23": {
-          "open": 36.25,
-          "high": 37.02,
-          "low": 36.25,
-          "close": 36.94,
-          "pnl_pct": -1.79
+          "open": 35.86,
+          "high": 36.61,
+          "low": 35.86,
+          "close": 36.53,
+          "pnl_pct": -0.66
         },
         "2026-06-24": {
-          "open": 36.94,
-          "high": 37.74,
-          "low": 36.58,
-          "close": 37.51,
+          "open": 36.53,
+          "high": 37.33,
+          "low": 36.18,
+          "close": 37.1,
+          "pnl_pct": -2.23
+        },
+        "2026-06-25": {
+          "open": 37.32,
+          "high": 37.87,
+          "low": 37.24,
+          "close": 37.78,
           "pnl_pct": -4.0
         }
       },
-      "close_date": "2026-06-24",
+      "close_date": "2026-06-25",
       "close_price": 37.74,
       "final_pnl_pct": -4.0,
       "close_reason": "stop_loss",
@@ -1047,21 +1054,28 @@ window.PORTFOLIO_B = {
       "max_hold_date": "2026-06-29",
       "daily_prices": {
         "2026-06-23": {
-          "open": 36.25,
-          "high": 37.02,
-          "low": 36.25,
-          "close": 36.94,
-          "pnl_pct": -1.79
+          "open": 35.86,
+          "high": 36.61,
+          "low": 35.86,
+          "close": 36.53,
+          "pnl_pct": -0.66
         },
         "2026-06-24": {
-          "open": 36.94,
-          "high": 37.74,
-          "low": 36.58,
-          "close": 37.51,
+          "open": 36.53,
+          "high": 37.33,
+          "low": 36.18,
+          "close": 37.1,
+          "pnl_pct": -2.23
+        },
+        "2026-06-25": {
+          "open": 37.32,
+          "high": 37.87,
+          "low": 37.24,
+          "close": 37.78,
           "pnl_pct": -4.0
         }
       },
-      "close_date": "2026-06-24",
+      "close_date": "2026-06-25",
       "close_price": 37.74,
       "final_pnl_pct": -4.0,
       "close_reason": "stop_loss",
@@ -1195,48 +1209,48 @@ window.PORTFOLIO_B = {
       "max_hold_date": "2026-07-01",
       "daily_prices": {
         "2026-06-25": {
-          "open": 36.38,
-          "high": 37.02,
-          "low": 36.38,
-          "close": 36.72,
-          "pnl_pct": -0.6
+          "open": 36.16,
+          "high": 36.79,
+          "low": 36.16,
+          "close": 36.49,
+          "pnl_pct": 0.03
         },
         "2026-06-26": {
-          "open": 36.85,
-          "high": 37.53,
-          "low": 36.33,
-          "close": 36.78,
-          "pnl_pct": -0.77
+          "open": 36.62,
+          "high": 37.31,
+          "low": 36.11,
+          "close": 36.55,
+          "pnl_pct": -0.14
         },
         "2026-06-29": {
-          "open": 36.8,
-          "high": 37.52,
-          "low": 36.5,
-          "close": 37.07,
-          "pnl_pct": -1.56
+          "open": 36.57,
+          "high": 37.3,
+          "low": 36.28,
+          "close": 36.84,
+          "pnl_pct": -0.93
         },
         "2026-06-30": {
-          "open": 36.87,
-          "high": 37.22,
-          "low": 36.38,
-          "close": 36.61,
-          "pnl_pct": -0.3
+          "open": 36.64,
+          "high": 37.0,
+          "low": 36.16,
+          "close": 36.39,
+          "pnl_pct": 0.3
         },
         "2026-07-01": {
-          "open": 36.39,
-          "high": 37.79,
-          "low": 36.39,
-          "close": 37.46,
-          "pnl_pct": -2.63
+          "open": 36.17,
+          "high": 37.56,
+          "low": 36.17,
+          "close": 37.24,
+          "pnl_pct": -2.03
         }
       },
       "close_date": "2026-07-01",
-      "close_price": 37.46,
-      "final_pnl_pct": -2.63,
+      "close_price": 37.24,
+      "final_pnl_pct": -2.03,
       "close_reason": "max_hold",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": -14.48
+      "realized_pnl_usd": -11.63
     },
     {
       "ticker": "SBFG",
@@ -2222,9 +2236,9 @@ window.PORTFOLIO_B = {
     "total_trades": 52,
     "win_trades": 27,
     "win_rate": 51.9,
-    "total_realized_pnl_usd": 220.84,
+    "total_realized_pnl_usd": 223.69,
     "open_unrealized_pnl_usd": 0,
-    "portfolio_value": 2220.84,
-    "updated_at": "2026-12-05"
+    "portfolio_value": 2223.69,
+    "updated_at": "2026-12-08"
   }
 };

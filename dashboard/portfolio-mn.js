@@ -174,8 +174,8 @@ window.PORTFOLIO_MN = {
           "pnl_pct": 9.22
         }
       },
-      "position_usd": 197.77,
-      "unrealized_pnl_usd": 18.23
+      "position_usd": 197.78,
+      "unrealized_pnl_usd": 18.24
     },
     {
       "ticker": "ANDE",
@@ -199,7 +199,7 @@ window.PORTFOLIO_MN = {
           "pnl_pct": -0.26
         }
       },
-      "position_usd": 197.77,
+      "position_usd": 197.78,
       "unrealized_pnl_usd": -0.51
     },
     {
@@ -224,7 +224,7 @@ window.PORTFOLIO_MN = {
           "pnl_pct": 1.04
         }
       },
-      "position_usd": 173.99,
+      "position_usd": 174.02,
       "unrealized_pnl_usd": 1.81
     }
   ],
@@ -3097,25 +3097,25 @@ window.PORTFOLIO_MN = {
       "name": "Unity Bancorp",
       "action": "BUY",
       "signal_date": "2026-07-17",
-      "entry_price": 57.08,
+      "entry_price": 56.91,
       "allocated_usd": 500,
-      "shares": 8.7596,
+      "shares": 8.7858,
       "actual_position_usd": 500.0,
       "entry_commission": 1.0,
-      "take_profit": 65.64,
-      "stop_loss": 55.94,
+      "take_profit": 65.45,
+      "stop_loss": 55.77,
       "max_hold_date": "2026-07-21",
       "daily_prices": {
         "2026-07-20": {
-          "open": 57.35,
-          "high": 57.77,
-          "low": 55.93,
-          "close": 56.94,
+          "open": 57.18,
+          "high": 57.6,
+          "low": 55.76,
+          "close": 56.77,
           "pnl_pct": -2.0
         }
       },
       "close_date": "2026-07-20",
-      "close_price": 55.94,
+      "close_price": 55.77,
       "final_pnl_pct": -2.0,
       "close_reason": "stop_loss",
       "exit_commission": 1.0,
@@ -4890,25 +4890,25 @@ window.PORTFOLIO_MN = {
       "name": "John B. Sanfilippo & Son",
       "action": "BUY",
       "signal_date": "2026-08-18",
-      "entry_price": 83.47,
+      "entry_price": 80.69,
       "allocated_usd": 500,
-      "shares": 5.9902,
+      "shares": 6.1966,
       "actual_position_usd": 500.0,
       "entry_commission": 1.0,
-      "take_profit": 95.99,
-      "stop_loss": 81.8,
+      "take_profit": 92.79,
+      "stop_loss": 79.08,
       "max_hold_date": "2026-08-20",
       "daily_prices": {
         "2026-08-19": {
-          "open": 83.96,
-          "high": 85.09,
-          "low": 80.6,
-          "close": 81.3,
+          "open": 81.17,
+          "high": 82.26,
+          "low": 77.92,
+          "close": 78.6,
           "pnl_pct": -2.0
         }
       },
       "close_date": "2026-08-19",
-      "close_price": 81.8,
+      "close_price": 79.08,
       "final_pnl_pct": -2.0,
       "close_reason": "stop_loss",
       "exit_commission": 1.0,
@@ -5114,30 +5114,30 @@ window.PORTFOLIO_MN = {
       "name": "John B. Sanfilippo & Son",
       "action": "BUY",
       "signal_date": "2026-08-20",
-      "entry_price": 75.76,
+      "entry_price": 73.24,
       "allocated_usd": 500,
-      "shares": 6.5998,
+      "shares": 6.8269,
       "actual_position_usd": 500.0,
       "entry_commission": 1.0,
-      "take_profit": 87.12,
-      "stop_loss": 74.24,
+      "take_profit": 84.23,
+      "stop_loss": 71.78,
       "max_hold_date": "2026-08-24",
       "daily_prices": {
         "2026-08-21": {
-          "open": 75.92,
-          "high": 76.69,
-          "low": 72.57,
-          "close": 73.72,
-          "pnl_pct": -2.01
+          "open": 73.4,
+          "high": 74.14,
+          "low": 70.16,
+          "close": 71.27,
+          "pnl_pct": -1.99
         }
       },
       "close_date": "2026-08-21",
-      "close_price": 74.24,
-      "final_pnl_pct": -2.01,
+      "close_price": 71.78,
+      "final_pnl_pct": -1.99,
       "close_reason": "stop_loss",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": -4.01,
+      "realized_pnl_usd": -3.97,
       "position_usd": 199.51
     },
     {
@@ -5169,7 +5169,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -3.96,
-      "position_usd": 198.77
+      "position_usd": 198.78
     },
     {
       "ticker": "SCSC",
@@ -5200,7 +5200,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -3.96,
-      "position_usd": 198.77
+      "position_usd": 198.78
     },
     {
       "ticker": "VIRT",
@@ -5238,7 +5238,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": 5.63,
-      "position_usd": 198.77
+      "position_usd": 198.78
     },
     {
       "ticker": "TSBK",
@@ -5276,7 +5276,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": 0.8,
-      "position_usd": 181.0
+      "position_usd": 181.03
     },
     {
       "ticker": "XNCR",
@@ -5307,7 +5307,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -3.96,
-      "position_usd": 197.98
+      "position_usd": 197.99
     },
     {
       "ticker": "TCMD",
@@ -5338,7 +5338,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -3.83,
-      "position_usd": 191.65
+      "position_usd": 191.66
     },
     {
       "ticker": "EZPW",
@@ -5469,7 +5469,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": 5.18,
-      "position_usd": 174.5
+      "position_usd": 174.53
     },
     {
       "ticker": "EZPW",
@@ -5500,7 +5500,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -3.93,
-      "position_usd": 196.65
+      "position_usd": 196.66
     },
     {
       "ticker": "SCSC",
@@ -5538,7 +5538,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -1.08,
-      "position_usd": 196.65
+      "position_usd": 196.66
     },
     {
       "ticker": "VIRT",
@@ -5607,7 +5607,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -3.95,
-      "position_usd": 196.29
+      "position_usd": 196.3
     },
     {
       "ticker": "URBN",
@@ -5645,7 +5645,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": 3.2,
-      "position_usd": 196.29
+      "position_usd": 196.3
     },
     {
       "ticker": "TISI",
@@ -5683,7 +5683,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": 15.86,
-      "position_usd": 196.29
+      "position_usd": 196.3
     },
     {
       "ticker": "MVBF",
@@ -5720,8 +5720,8 @@ window.PORTFOLIO_MN = {
       "close_reason": "max_hold",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": 3.53,
-      "position_usd": 163.65
+      "realized_pnl_usd": 3.54,
+      "position_usd": 163.67
     },
     {
       "ticker": "XNCR",
@@ -5783,7 +5783,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -3.98,
-      "position_usd": 197.77
+      "position_usd": 197.78
     },
     {
       "ticker": "CHEF",
@@ -5845,7 +5845,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -3.86,
-      "position_usd": 189.92
+      "position_usd": 189.93
     },
     {
       "ticker": "SWBI",
@@ -5945,7 +5945,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": 0.75,
-      "position_usd": 178.64
+      "position_usd": 178.65
     },
     {
       "ticker": "FEIM",
@@ -5976,7 +5976,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -3.59,
-      "position_usd": 179.39
+      "position_usd": 179.4
     },
     {
       "ticker": "PSTL",
@@ -6076,7 +6076,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -3.43,
-      "position_usd": 171.32
+      "position_usd": 171.33
     },
     {
       "ticker": "AMRX",
@@ -6153,13 +6153,13 @@ window.PORTFOLIO_MN = {
     "total_trades": 176,
     "win_trades": 45,
     "win_rate": 25.6,
-    "total_realized_pnl_usd": -51.74,
+    "total_realized_pnl_usd": -51.7,
     "open_unrealized_pnl_usd": 44.07,
-    "portfolio_value": 1992.33,
+    "portfolio_value": 1992.37,
     "total_commission_usd": 352.0,
     "skipped_gap": 72,
     "skipped_zero_shares": 0,
-    "skipped_no_cash": 257,
-    "updated_at": "2026-12-04"
+    "skipped_no_cash": 256,
+    "updated_at": "2026-12-08"
   }
 };

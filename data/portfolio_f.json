@@ -876,44 +876,44 @@
       "take_profit_2": 30.85,
       "stop_loss": 37.38,
       "max_hold_date": "2026-06-24",
-      "day1_open": 35.77,
+      "day1_open": 35.38,
       "daily_prices": {
         "2026-06-22": {
-          "open": 35.77,
-          "high": 36.51,
-          "low": 35.77,
-          "close": 36.36,
-          "pnl_pct": -0.19
+          "open": 35.38,
+          "high": 36.11,
+          "low": 35.38,
+          "close": 35.96,
+          "pnl_pct": 0.91
         },
         "2026-06-23": {
-          "open": 36.25,
-          "high": 37.02,
-          "low": 36.25,
-          "close": 36.94,
-          "pnl_pct": -1.79
+          "open": 35.86,
+          "high": 36.61,
+          "low": 35.86,
+          "close": 36.53,
+          "pnl_pct": -0.66
         },
         "2026-06-24": {
-          "open": 36.94,
-          "high": 37.74,
-          "low": 36.58,
-          "close": 37.51,
-          "pnl_pct": -3.36
+          "open": 36.53,
+          "high": 37.33,
+          "low": 36.18,
+          "close": 37.1,
+          "pnl_pct": -2.23
         }
       },
       "t1_exit_date": "2026-06-24",
-      "t1_exit_price": 37.38,
-      "t1_exit_reason": "stop_loss",
+      "t1_exit_price": 37.1,
+      "t1_exit_reason": "max_hold",
       "t2_exit_date": "2026-06-24",
-      "t2_exit_price": 37.38,
-      "t2_exit_reason": "stop_loss",
-      "t1_gross_pnl": -6.54,
-      "t2_gross_pnl": -7.63,
+      "t2_exit_price": 37.1,
+      "t2_exit_reason": "max_hold",
+      "t1_gross_pnl": -4.86,
+      "t2_gross_pnl": -5.67,
       "close_date": "2026-06-24",
-      "close_reason": "stop_loss+stop_loss",
-      "final_pnl_pct": -3.0,
-      "commission_total": 2.0,
-      "realized_pnl_usd": -16.17,
-      "sl_unified": true
+      "close_reason": "max_hold+max_hold",
+      "final_pnl_pct": -2.23,
+      "commission_total": 3.0,
+      "realized_pnl_usd": -13.53,
+      "sl_unified": false
     },
     {
       "ticker": "SWBI",
@@ -1013,32 +1013,39 @@
       "take_profit_2": 30.85,
       "stop_loss": 37.38,
       "max_hold_date": "2026-06-25",
-      "day1_open": 36.25,
+      "day1_open": 35.86,
       "daily_prices": {
         "2026-06-23": {
-          "open": 36.25,
-          "high": 37.02,
-          "low": 36.25,
-          "close": 36.94,
-          "pnl_pct": -1.79
+          "open": 35.86,
+          "high": 36.61,
+          "low": 35.86,
+          "close": 36.53,
+          "pnl_pct": -0.66
         },
         "2026-06-24": {
-          "open": 36.94,
-          "high": 37.74,
-          "low": 36.58,
-          "close": 37.51,
-          "pnl_pct": -3.36
+          "open": 36.53,
+          "high": 37.33,
+          "low": 36.18,
+          "close": 37.1,
+          "pnl_pct": -2.23
+        },
+        "2026-06-25": {
+          "open": 37.32,
+          "high": 37.87,
+          "low": 37.24,
+          "close": 37.78,
+          "pnl_pct": -4.11
         }
       },
-      "t1_exit_date": "2026-06-24",
+      "t1_exit_date": "2026-06-25",
       "t1_exit_price": 37.38,
       "t1_exit_reason": "stop_loss",
-      "t2_exit_date": "2026-06-24",
+      "t2_exit_date": "2026-06-25",
       "t2_exit_price": 37.38,
       "t2_exit_reason": "stop_loss",
       "t1_gross_pnl": -6.54,
       "t2_gross_pnl": -7.63,
-      "close_date": "2026-06-24",
+      "close_date": "2026-06-25",
       "close_reason": "stop_loss+stop_loss",
       "final_pnl_pct": -3.0,
       "commission_total": 2.0,
@@ -1116,43 +1123,43 @@
       "take_profit_2": 31.02,
       "stop_loss": 37.59,
       "max_hold_date": "2026-06-29",
-      "day1_open": 36.38,
+      "day1_open": 36.16,
       "daily_prices": {
         "2026-06-25": {
-          "open": 36.38,
-          "high": 37.02,
-          "low": 36.38,
-          "close": 36.72,
-          "pnl_pct": -0.6
+          "open": 36.16,
+          "high": 36.79,
+          "low": 36.16,
+          "close": 36.49,
+          "pnl_pct": 0.03
         },
         "2026-06-26": {
-          "open": 36.85,
-          "high": 37.53,
-          "low": 36.33,
-          "close": 36.78,
-          "pnl_pct": -0.77
+          "open": 36.62,
+          "high": 37.31,
+          "low": 36.11,
+          "close": 36.55,
+          "pnl_pct": -0.14
         },
         "2026-06-29": {
-          "open": 36.8,
-          "high": 37.52,
-          "low": 36.5,
-          "close": 37.07,
-          "pnl_pct": -1.56
+          "open": 36.57,
+          "high": 37.3,
+          "low": 36.28,
+          "close": 36.84,
+          "pnl_pct": -0.93
         }
       },
       "t1_exit_date": "2026-06-29",
-      "t1_exit_price": 37.07,
+      "t1_exit_price": 36.84,
       "t1_exit_reason": "max_hold",
       "t2_exit_date": "2026-06-29",
-      "t2_exit_price": 37.07,
+      "t2_exit_price": 36.84,
       "t2_exit_reason": "max_hold",
-      "t1_gross_pnl": -3.42,
-      "t2_gross_pnl": -3.99,
+      "t1_gross_pnl": -2.04,
+      "t2_gross_pnl": -2.38,
       "close_date": "2026-06-29",
       "close_reason": "max_hold+max_hold",
-      "final_pnl_pct": -1.56,
+      "final_pnl_pct": -0.93,
       "commission_total": 3.0,
-      "realized_pnl_usd": -10.41,
+      "realized_pnl_usd": -7.42,
       "sl_unified": false
     },
     {
@@ -1731,12 +1738,12 @@
     "total_trades": 33,
     "win_trades": 19,
     "win_rate": 57.6,
-    "total_realized_pnl_usd": 329.15,
+    "total_realized_pnl_usd": 334.78,
     "open_unrealized_pnl_usd": 8.22,
-    "portfolio_value": 2337.37,
-    "total_commission_usd": 90.0,
+    "portfolio_value": 2343.0,
+    "total_commission_usd": 91.0,
     "skipped_gap": 11,
     "skipped_zero_shares": 7,
-    "updated_at": "2026-12-04"
+    "updated_at": "2026-12-08"
   }
 }
