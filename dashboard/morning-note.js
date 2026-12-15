@@ -1,7 +1,7 @@
 // 金融晨报数据 — 每日 07:30 自动更新
 window.MORNING_NOTE = {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T20:23:00",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T00:54:00",
   "market_status": "pre-market",
   "market": {
     "sp500_futures_pct": 0,
