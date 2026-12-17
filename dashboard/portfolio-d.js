@@ -1399,19 +1399,19 @@ window.PORTFOLIO_D = {
           "close": 54.88,
           "pnl_pct": 0.22
         },
-        "2026-12-16": {
-          "close": 45.77,
-          "pnl_pct": 16.78
+        "2026-12-17": {
+          "close": 46.45,
+          "pnl_pct": 15.55
         }
       },
       "gap_checked": true,
-      "day1_open": 45.87,
-      "day1_gap_pct": -16.6,
-      "close_date": "2026-12-16",
-      "close_price": 45.77,
-      "final_pnl_pct": 16.78,
+      "day1_open": 46.24,
+      "day1_gap_pct": -15.93,
+      "close_date": "2026-12-17",
+      "close_price": 46.45,
+      "final_pnl_pct": 15.55,
       "close_reason": "take_profit",
-      "realized_pnl_usd": 83.91
+      "realized_pnl_usd": 77.73
     }
   ],
   "_note": "Plan D 模拟盘：TP +15% / SL -3% / 最大2交易日 / 不利跳空>1%过滤 / IBKR佣金$0.005/股min$1",
@@ -1419,10 +1419,10 @@ window.PORTFOLIO_D = {
     "total_trades": 40,
     "win_trades": 24,
     "win_rate": 60.0,
-    "total_realized_pnl_usd": 478.78,
+    "total_realized_pnl_usd": 472.6,
     "open_unrealized_pnl_usd": 0,
-    "portfolio_value": 2478.78,
+    "portfolio_value": 2472.6,
     "skipped_gap": 12,
-    "updated_at": "2026-12-17"
+    "updated_at": "2026-12-18"
   }
 };
