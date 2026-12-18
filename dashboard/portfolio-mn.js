@@ -224,7 +224,7 @@ window.PORTFOLIO_MN = {
           "pnl_pct": 1.04
         }
       },
-      "position_usd": 173.98,
+      "position_usd": 173.95,
       "unrealized_pnl_usd": 1.81
     }
   ],
@@ -3690,30 +3690,30 @@ window.PORTFOLIO_MN = {
       "name": "犹他医疗产品",
       "action": "BUY",
       "signal_date": "2026-07-29",
-      "entry_price": 70.64,
+      "entry_price": 70.32,
       "allocated_usd": 500,
-      "shares": 7.0781,
+      "shares": 7.1104,
       "actual_position_usd": 500.0,
       "entry_commission": 1.0,
-      "take_profit": 81.24,
-      "stop_loss": 69.23,
+      "take_profit": 80.87,
+      "stop_loss": 68.91,
       "max_hold_date": "2026-07-31",
       "daily_prices": {
         "2026-07-30": {
-          "open": 71.0,
-          "high": 71.74,
-          "low": 69.14,
-          "close": 69.28,
-          "pnl_pct": -2.0
+          "open": 70.68,
+          "high": 71.41,
+          "low": 68.83,
+          "close": 68.97,
+          "pnl_pct": -2.01
         }
       },
       "close_date": "2026-07-30",
-      "close_price": 69.23,
-      "final_pnl_pct": -2.0,
+      "close_price": 68.91,
+      "final_pnl_pct": -2.01,
       "close_reason": "stop_loss",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": -4.11,
+      "realized_pnl_usd": -4.13,
       "position_usd": 205.34
     },
     {
@@ -3814,37 +3814,37 @@ window.PORTFOLIO_MN = {
       "name": "犹他医疗产品",
       "action": "BUY",
       "signal_date": "2026-07-30",
-      "entry_price": 69.28,
+      "entry_price": 68.97,
       "allocated_usd": 500,
-      "shares": 7.2171,
+      "shares": 7.2495,
       "actual_position_usd": 500.0,
       "entry_commission": 1.0,
-      "take_profit": 79.67,
-      "stop_loss": 67.89,
+      "take_profit": 79.32,
+      "stop_loss": 67.59,
       "max_hold_date": "2026-08-03",
       "daily_prices": {
         "2026-07-31": {
-          "open": 69.73,
-          "high": 70.46,
-          "low": 69.12,
-          "close": 70.22,
+          "open": 69.41,
+          "high": 70.15,
+          "low": 68.81,
+          "close": 69.91,
           "pnl_pct": 1.36
         },
         "2026-08-03": {
-          "open": 71.71,
-          "high": 74.7,
-          "low": 70.73,
-          "close": 72.45,
-          "pnl_pct": 4.58
+          "open": 71.38,
+          "high": 74.36,
+          "low": 70.41,
+          "close": 72.12,
+          "pnl_pct": 4.57
         }
       },
       "close_date": "2026-08-03",
-      "close_price": 72.45,
-      "final_pnl_pct": 4.58,
+      "close_price": 72.12,
+      "final_pnl_pct": 4.57,
       "close_reason": "max_hold",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": 9.33,
+      "realized_pnl_usd": 9.31,
       "position_usd": 203.7
     },
     {
@@ -4128,7 +4128,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -4.09,
-      "position_usd": 204.67
+      "position_usd": 204.66
     },
     {
       "ticker": "CROX",
@@ -4159,7 +4159,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -4.09,
-      "position_usd": 204.67
+      "position_usd": 204.66
     },
     {
       "ticker": "INFU",
@@ -4583,7 +4583,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -3.89,
-      "position_usd": 195.6
+      "position_usd": 195.57
     },
     {
       "ticker": "TISI",
@@ -4721,7 +4721,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": 6.67,
-      "position_usd": 188.91
+      "position_usd": 188.88
     },
     {
       "ticker": "TCMD",
@@ -4790,7 +4790,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -3.85,
-      "position_usd": 192.71
+      "position_usd": 192.7
     },
     {
       "ticker": "TISI",
@@ -4913,8 +4913,8 @@ window.PORTFOLIO_MN = {
       "close_reason": "stop_loss",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": -3.64,
-      "position_usd": 181.77
+      "realized_pnl_usd": -3.63,
+      "position_usd": 181.74
     },
     {
       "ticker": "SMCI",
@@ -5045,7 +5045,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": 4.63,
-      "position_usd": 170.9
+      "position_usd": 170.87
     },
     {
       "ticker": "RRGB",
@@ -5276,7 +5276,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": 0.8,
-      "position_usd": 180.98
+      "position_usd": 180.96
     },
     {
       "ticker": "XNCR",
@@ -5469,7 +5469,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": 5.18,
-      "position_usd": 174.49
+      "position_usd": 174.46
     },
     {
       "ticker": "EZPW",
@@ -5576,7 +5576,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -3.77,
-      "position_usd": 188.32
+      "position_usd": 188.31
     },
     {
       "ticker": "XNCR",
@@ -5721,7 +5721,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": 3.53,
-      "position_usd": 163.63
+      "position_usd": 163.6
     },
     {
       "ticker": "XNCR",
@@ -5752,7 +5752,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -3.87,
-      "position_usd": 192.35
+      "position_usd": 192.34
     },
     {
       "ticker": "CDNA",
@@ -5814,7 +5814,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -3.88,
-      "position_usd": 193.8
+      "position_usd": 193.79
     },
     {
       "ticker": "AOUT",
@@ -5852,30 +5852,30 @@ window.PORTFOLIO_MN = {
       "name": "史密斯威森",
       "action": "BUY",
       "signal_date": "2026-09-09",
-      "entry_price": 13.27,
+      "entry_price": 13.16,
       "allocated_usd": 500,
-      "shares": 37.679,
+      "shares": 37.9939,
       "actual_position_usd": 500.0,
       "entry_commission": 1.0,
-      "take_profit": 15.26,
-      "stop_loss": 13.0,
+      "take_profit": 15.13,
+      "stop_loss": 12.9,
       "max_hold_date": "2026-09-11",
       "daily_prices": {
         "2026-09-10": {
-          "open": 13.18,
-          "high": 13.21,
-          "low": 12.98,
-          "close": 13.16,
-          "pnl_pct": -2.03
+          "open": 13.07,
+          "high": 13.1,
+          "low": 12.88,
+          "close": 13.05,
+          "pnl_pct": -1.98
         }
       },
       "close_date": "2026-09-10",
-      "close_price": 13.0,
-      "final_pnl_pct": -2.03,
+      "close_price": 12.9,
+      "final_pnl_pct": -1.98,
       "close_reason": "stop_loss",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": -3.78,
+      "realized_pnl_usd": -3.68,
       "position_usd": 186.06
     },
     {
@@ -5907,7 +5907,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -3.65,
-      "position_usd": 182.29
+      "position_usd": 182.38
     },
     {
       "ticker": "ANDE",
@@ -5945,7 +5945,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": 0.75,
-      "position_usd": 178.64
+      "position_usd": 178.73
     },
     {
       "ticker": "FEIM",
@@ -5976,7 +5976,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -3.59,
-      "position_usd": 179.39
+      "position_usd": 179.48
     },
     {
       "ticker": "PSTL",
@@ -6007,7 +6007,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -3.52,
-      "position_usd": 175.8
+      "position_usd": 175.89
     },
     {
       "ticker": "FEIM",
@@ -6044,8 +6044,8 @@ window.PORTFOLIO_MN = {
       "close_reason": "max_hold",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": -0.96,
-      "position_usd": 172.29
+      "realized_pnl_usd": -0.97,
+      "position_usd": 172.37
     },
     {
       "ticker": "AMRX",
@@ -6076,7 +6076,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -3.43,
-      "position_usd": 171.32
+      "position_usd": 171.41
     },
     {
       "ticker": "AMRX",
@@ -6114,7 +6114,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": 3.83,
-      "position_usd": 167.9
+      "position_usd": 167.98
     },
     {
       "ticker": "WEYS",
@@ -6145,7 +6145,7 @@ window.PORTFOLIO_MN = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -3.42,
-      "position_usd": 171.72
+      "position_usd": 171.81
     }
   ],
   "_note": "Plan H-广池 模拟盘：信号源=晨报中大盘精选，出场=H规则(TP+15%/SL-2%/2交易日/跳空>1%过滤)。与 H/H-DS 控制变量对照(只差信号来源)。",
@@ -6153,13 +6153,13 @@ window.PORTFOLIO_MN = {
     "total_trades": 176,
     "win_trades": 45,
     "win_rate": 25.6,
-    "total_realized_pnl_usd": -51.76,
-    "open_unrealized_pnl_usd": 44.07,
-    "portfolio_value": 1992.31,
+    "total_realized_pnl_usd": -51.71,
+    "open_unrealized_pnl_usd": 44.06,
+    "portfolio_value": 1992.35,
     "total_commission_usd": 352.0,
     "skipped_gap": 72,
     "skipped_zero_shares": 0,
     "skipped_no_cash": 257,
-    "updated_at": "2026-12-17"
+    "updated_at": "2026-12-18"
   }
 };

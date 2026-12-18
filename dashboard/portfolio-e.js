@@ -750,10 +750,10 @@ window.PORTFOLIO_E = {
       "vix": 17.28,
       "daily_prices": {
         "2026-06-23": {
-          "open": 15.87,
-          "high": 17.18,
-          "low": 15.72,
-          "close": 16.36,
+          "open": 15.75,
+          "high": 17.04,
+          "low": 15.6,
+          "close": 16.23,
           "pnl_pct": -2.99
         }
       },
@@ -910,17 +910,17 @@ window.PORTFOLIO_E = {
       "vix": 18.63,
       "daily_prices": {
         "2026-06-25": {
-          "open": 15.89,
-          "high": 16.09,
-          "low": 15.32,
-          "close": 15.4,
-          "pnl_pct": 7.62
+          "open": 15.77,
+          "high": 15.96,
+          "low": 15.2,
+          "close": 15.28,
+          "pnl_pct": 8.34
         },
         "2026-06-26": {
-          "open": 15.26,
-          "high": 15.41,
-          "low": 14.57,
-          "close": 14.95,
+          "open": 15.14,
+          "high": 15.29,
+          "low": 14.45,
+          "close": 14.83,
           "pnl_pct": 10.02
         }
       },
@@ -1291,6 +1291,53 @@ window.PORTFOLIO_E = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": 27.9
+    },
+    {
+      "ticker": "UTMD",
+      "name": "UTMD",
+      "action": "SELL",
+      "signal_date": "2026-07-03",
+      "entry_price": 72.78,
+      "allocated_usd": 500,
+      "shares": 6,
+      "actual_position_usd": 436.68,
+      "entry_commission": 1.0,
+      "take_profit": 65.5,
+      "stop_loss": 74.96,
+      "max_hold_days": 3,
+      "max_hold_date": "2026-07-08",
+      "regime": "neutral",
+      "vix": 16.15,
+      "daily_prices": {
+        "2026-07-06": {
+          "open": 73.75,
+          "high": 73.75,
+          "low": 70.88,
+          "close": 71.19,
+          "pnl_pct": 2.18
+        },
+        "2026-07-07": {
+          "open": 70.91,
+          "high": 70.91,
+          "low": 68.54,
+          "close": 68.73,
+          "pnl_pct": 5.56
+        },
+        "2026-07-08": {
+          "open": 67.62,
+          "high": 68.89,
+          "low": 66.67,
+          "close": 67.47,
+          "pnl_pct": 7.3
+        }
+      },
+      "close_date": "2026-07-08",
+      "close_price": 67.47,
+      "final_pnl_pct": 7.3,
+      "close_reason": "max_hold",
+      "exit_commission": 1.0,
+      "commission_total": 2.0,
+      "realized_pnl_usd": 29.88
     },
     {
       "ticker": "LGND",
@@ -1664,16 +1711,16 @@ window.PORTFOLIO_E = {
   ],
   "_note": "Plan E 智能市场适应：VIX自适应仓位+方向过滤，规则来自 Livermore/Jones/Druckenmiller/Minervini / IBKR佣金$0.005/股min$1",
   "stats": {
-    "total_trades": 38,
-    "win_trades": 22,
-    "win_rate": 57.9,
-    "total_realized_pnl_usd": 406.77,
+    "total_trades": 39,
+    "win_trades": 23,
+    "win_rate": 59.0,
+    "total_realized_pnl_usd": 436.65,
     "open_unrealized_pnl_usd": 8.22,
-    "portfolio_value": 2414.99,
-    "total_commission_usd": 76.0,
+    "portfolio_value": 2444.87,
+    "total_commission_usd": 78.0,
     "skipped_fear": 0,
     "skipped_direction": 5,
-    "skipped_gap": 8,
-    "updated_at": "2026-12-17"
+    "skipped_gap": 7,
+    "updated_at": "2026-12-18"
   }
 };

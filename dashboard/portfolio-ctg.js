@@ -760,13 +760,13 @@ window.PORTFOLIO_CTG = {
       "actual_position_usd": 498.48,
       "entry_commission": 1.0,
       "max_hold_date": "2026-06-23",
-      "day1_open": 15.87,
+      "day1_open": 15.75,
       "daily_prices": {
         "2026-06-23": {
-          "open": 15.87,
-          "high": 17.18,
-          "low": 15.72,
-          "close": 16.36,
+          "open": 15.75,
+          "high": 17.04,
+          "low": 15.6,
+          "close": 16.23,
           "pnl_pct": -3.98
         }
       },
@@ -864,13 +864,13 @@ window.PORTFOLIO_CTG = {
       "actual_position_usd": 483.43,
       "entry_commission": 1.0,
       "max_hold_date": "2026-06-25",
-      "day1_open": 15.89,
+      "day1_open": 15.77,
       "daily_prices": {
         "2026-06-25": {
-          "open": 15.89,
-          "high": 16.09,
-          "low": 15.32,
-          "close": 15.4,
+          "open": 15.77,
+          "high": 15.96,
+          "low": 15.2,
+          "close": 15.28,
           "pnl_pct": 7.98
         }
       },
@@ -1630,6 +1630,6 @@ window.PORTFOLIO_CTG = {
     "total_commission_usd": 72.0,
     "skipped_gap": 16,
     "skipped_zero_shares": 1,
-    "updated_at": "2026-12-17"
+    "updated_at": "2026-12-18"
   }
 };

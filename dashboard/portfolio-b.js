@@ -994,10 +994,10 @@ window.PORTFOLIO_B = {
       "max_hold_date": "2026-06-29",
       "daily_prices": {
         "2026-06-23": {
-          "open": 15.87,
-          "high": 17.18,
-          "low": 15.72,
-          "close": 16.36,
+          "open": 15.75,
+          "high": 17.04,
+          "low": 15.6,
+          "close": 16.23,
           "pnl_pct": -3.98
         }
       },
@@ -1179,10 +1179,10 @@ window.PORTFOLIO_B = {
       "max_hold_date": "2026-07-01",
       "daily_prices": {
         "2026-06-25": {
-          "open": 15.89,
-          "high": 16.09,
-          "low": 15.32,
-          "close": 15.4,
+          "open": 15.77,
+          "high": 15.96,
+          "low": 15.2,
+          "close": 15.28,
           "pnl_pct": 7.98
         }
       },
@@ -1714,35 +1714,28 @@ window.PORTFOLIO_B = {
       "max_hold_date": "2026-07-10",
       "daily_prices": {
         "2026-07-06": {
-          "open": 74.09,
-          "high": 74.09,
-          "low": 71.2,
-          "close": 71.51,
-          "pnl_pct": 1.74
+          "open": 73.75,
+          "high": 73.75,
+          "low": 70.88,
+          "close": 71.19,
+          "pnl_pct": 2.18
         },
         "2026-07-07": {
-          "open": 71.23,
-          "high": 71.23,
-          "low": 68.85,
-          "close": 69.04,
-          "pnl_pct": 5.14
+          "open": 70.91,
+          "high": 70.91,
+          "low": 68.54,
+          "close": 68.73,
+          "pnl_pct": 5.56
         },
         "2026-07-08": {
-          "open": 67.92,
-          "high": 69.2,
-          "low": 66.97,
-          "close": 67.78,
-          "pnl_pct": 6.87
-        },
-        "2026-07-09": {
-          "open": 66.12,
-          "high": 68.09,
-          "low": 66.12,
-          "close": 68.09,
+          "open": 67.62,
+          "high": 68.89,
+          "low": 66.67,
+          "close": 67.47,
           "pnl_pct": 8.0
         }
       },
-      "close_date": "2026-07-09",
+      "close_date": "2026-07-08",
       "close_price": 66.96,
       "final_pnl_pct": 8.0,
       "close_reason": "take_profit",
@@ -2239,6 +2232,6 @@ window.PORTFOLIO_B = {
     "total_realized_pnl_usd": 223.69,
     "open_unrealized_pnl_usd": 0,
     "portfolio_value": 2223.69,
-    "updated_at": "2026-12-18"
+    "updated_at": "2026-12-19"
   }
 };

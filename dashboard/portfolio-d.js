@@ -732,10 +732,10 @@ window.PORTFOLIO_D = {
       "max_hold_date": "2026-06-24",
       "daily_prices": {
         "2026-06-23": {
-          "open": 15.87,
-          "high": 17.18,
-          "low": 15.72,
-          "close": 16.36,
+          "open": 15.75,
+          "high": 17.04,
+          "low": 15.6,
+          "close": 16.23,
           "pnl_pct": -2.99
         }
       },
@@ -829,27 +829,27 @@ window.PORTFOLIO_D = {
       "max_hold_date": "2026-06-26",
       "daily_prices": {
         "2026-06-25": {
-          "open": 15.89,
-          "high": 16.09,
-          "low": 15.32,
-          "close": 15.4,
-          "pnl_pct": 7.62
+          "open": 15.77,
+          "high": 15.96,
+          "low": 15.2,
+          "close": 15.28,
+          "pnl_pct": 8.34
         },
         "2026-06-26": {
-          "open": 15.26,
-          "high": 15.41,
-          "low": 14.57,
-          "close": 14.95,
-          "pnl_pct": 10.32
+          "open": 15.14,
+          "high": 15.29,
+          "low": 14.45,
+          "close": 14.83,
+          "pnl_pct": 11.04
         }
       },
       "close_date": "2026-06-26",
-      "close_price": 14.95,
-      "final_pnl_pct": 10.32,
+      "close_price": 14.83,
+      "final_pnl_pct": 11.04,
       "close_reason": "max_hold",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": 47.89
+      "realized_pnl_usd": 51.37
     },
     {
       "ticker": "OBT",
@@ -1399,19 +1399,19 @@ window.PORTFOLIO_D = {
           "close": 54.88,
           "pnl_pct": 0.22
         },
-        "2026-12-17": {
-          "close": 45.95,
-          "pnl_pct": 16.45
+        "2026-12-18": {
+          "close": 44.85,
+          "pnl_pct": 18.45
         }
       },
       "gap_checked": true,
-      "day1_open": 46.24,
-      "day1_gap_pct": -15.93,
-      "close_date": "2026-12-17",
-      "close_price": 45.95,
-      "final_pnl_pct": 16.45,
+      "day1_open": 45.64,
+      "day1_gap_pct": -17.02,
+      "close_date": "2026-12-18",
+      "close_price": 44.85,
+      "final_pnl_pct": 18.45,
       "close_reason": "take_profit",
-      "realized_pnl_usd": 82.27
+      "realized_pnl_usd": 92.27
     }
   ],
   "_note": "Plan D 模拟盘：TP +15% / SL -3% / 最大2交易日 / 不利跳空>1%过滤 / IBKR佣金$0.005/股min$1",
@@ -1419,10 +1419,10 @@ window.PORTFOLIO_D = {
     "total_trades": 40,
     "win_trades": 24,
     "win_rate": 60.0,
-    "total_realized_pnl_usd": 477.14,
+    "total_realized_pnl_usd": 490.62,
     "open_unrealized_pnl_usd": 0,
-    "portfolio_value": 2477.14,
+    "portfolio_value": 2490.62,
     "skipped_gap": 12,
-    "updated_at": "2026-12-18"
+    "updated_at": "2026-12-19"
   }
 };

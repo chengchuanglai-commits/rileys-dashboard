@@ -931,14 +931,14 @@ window.PORTFOLIO_F = {
       "take_profit_2": 13.67,
       "stop_loss": 16.56,
       "max_hold_date": "2026-06-25",
-      "day1_open": 15.87,
+      "day1_open": 15.75,
       "daily_prices": {
         "2026-06-23": {
-          "open": 15.87,
-          "high": 17.18,
-          "low": 15.72,
-          "close": 16.36,
-          "pnl_pct": -1.74
+          "open": 15.75,
+          "high": 17.04,
+          "low": 15.6,
+          "close": 16.23,
+          "pnl_pct": -0.93
         }
       },
       "t1_exit_date": "2026-06-23",
@@ -1068,43 +1068,43 @@ window.PORTFOLIO_F = {
       "take_profit_2": 14.17,
       "stop_loss": 17.17,
       "max_hold_date": "2026-06-29",
-      "day1_open": 15.89,
+      "day1_open": 15.77,
       "daily_prices": {
         "2026-06-25": {
-          "open": 15.89,
-          "high": 16.09,
-          "low": 15.32,
-          "close": 15.4,
-          "pnl_pct": 7.62
+          "open": 15.77,
+          "high": 15.96,
+          "low": 15.2,
+          "close": 15.28,
+          "pnl_pct": 8.34
         },
         "2026-06-26": {
-          "open": 15.26,
-          "high": 15.41,
-          "low": 14.57,
-          "close": 14.95,
-          "pnl_pct": 10.32
+          "open": 15.14,
+          "high": 15.29,
+          "low": 14.45,
+          "close": 14.83,
+          "pnl_pct": 11.04
         },
         "2026-06-29": {
-          "open": 15.39,
-          "high": 15.41,
-          "low": 14.89,
-          "close": 15.11,
-          "pnl_pct": 9.36
+          "open": 15.27,
+          "high": 15.29,
+          "low": 14.77,
+          "close": 15.0,
+          "pnl_pct": 10.02
         }
       },
       "t1_exit_date": "2026-06-25",
       "t1_exit_price": 15.42,
       "t1_exit_reason": "take_profit_1",
       "t2_exit_date": "2026-06-29",
-      "t2_exit_price": 15.11,
+      "t2_exit_price": 15.0,
       "t2_exit_reason": "max_hold",
       "t1_gross_pnl": 17.5,
-      "t2_gross_pnl": 23.4,
+      "t2_gross_pnl": 25.05,
       "close_date": "2026-06-29",
       "close_reason": "take_profit_1+max_hold",
-      "final_pnl_pct": 8.46,
+      "final_pnl_pct": 8.8,
       "commission_total": 3.0,
-      "realized_pnl_usd": 37.9,
+      "realized_pnl_usd": 39.55,
       "sl_unified": false
     },
     {
@@ -1738,12 +1738,12 @@ window.PORTFOLIO_F = {
     "total_trades": 33,
     "win_trades": 19,
     "win_rate": 57.6,
-    "total_realized_pnl_usd": 334.78,
+    "total_realized_pnl_usd": 336.43,
     "open_unrealized_pnl_usd": 8.22,
-    "portfolio_value": 2343.0,
+    "portfolio_value": 2344.65,
     "total_commission_usd": 91.0,
     "skipped_gap": 11,
     "skipped_zero_shares": 7,
-    "updated_at": "2026-12-17"
+    "updated_at": "2026-12-18"
   }
 };
