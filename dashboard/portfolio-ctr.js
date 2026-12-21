@@ -1041,51 +1041,51 @@ window.PORTFOLIO_CTR = {
       "actual_position_usd": 493.0,
       "entry_commission": 1.0,
       "max_hold_date": "2026-06-30",
-      "day1_open": 17.22,
+      "day1_open": 17.06,
       "daily_prices": {
         "2026-06-24": {
-          "open": 17.22,
-          "high": 17.46,
-          "low": 16.68,
-          "close": 16.91,
-          "pnl_pct": 0.53
+          "open": 17.06,
+          "high": 17.3,
+          "low": 16.53,
+          "close": 16.75,
+          "pnl_pct": 1.47
         },
         "2026-06-25": {
-          "open": 17.04,
-          "high": 17.3,
-          "low": 16.76,
-          "close": 17.01,
-          "pnl_pct": -0.06
+          "open": 16.88,
+          "high": 17.14,
+          "low": 16.61,
+          "close": 16.85,
+          "pnl_pct": 0.88
         },
         "2026-06-26": {
-          "open": 16.83,
-          "high": 17.27,
-          "low": 16.66,
-          "close": 16.96,
-          "pnl_pct": 0.24
+          "open": 16.68,
+          "high": 17.11,
+          "low": 16.51,
+          "close": 16.8,
+          "pnl_pct": 1.18
         },
         "2026-06-29": {
-          "open": 15.67,
-          "high": 17.22,
-          "low": 14.96,
-          "close": 16.89,
-          "pnl_pct": 0.65
+          "open": 15.53,
+          "high": 17.06,
+          "low": 14.82,
+          "close": 16.73,
+          "pnl_pct": 1.59
         },
         "2026-06-30": {
-          "open": 16.78,
-          "high": 17.82,
-          "low": 16.71,
-          "close": 17.68,
-          "pnl_pct": 8.47
+          "open": 16.63,
+          "high": 17.66,
+          "low": 16.56,
+          "close": 17.52,
+          "pnl_pct": 9.35
         }
       },
       "close_date": "2026-06-30",
-      "close_price": 15.56,
-      "final_pnl_pct": 8.47,
+      "close_price": 15.41,
+      "final_pnl_pct": 9.35,
       "close_reason": "trail_stop",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": 17.89,
+      "realized_pnl_usd": 19.75,
       "position_usd": 211.24
     },
     {
@@ -1254,8 +1254,8 @@ window.PORTFOLIO_CTR = {
       "close_reason": "trail_stop",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": 6.58,
-      "position_usd": 222.32
+      "realized_pnl_usd": 6.59,
+      "position_usd": 222.51
     },
     {
       "ticker": "DGII",
@@ -1305,8 +1305,8 @@ window.PORTFOLIO_CTR = {
       "close_reason": "trail_stop",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": 7.91,
-      "position_usd": 222.32
+      "realized_pnl_usd": 7.92,
+      "position_usd": 222.51
     },
     {
       "ticker": "MVBF",
@@ -1363,8 +1363,8 @@ window.PORTFOLIO_CTR = {
       "close_reason": "trail_stop",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": 11.18,
-      "position_usd": 222.32
+      "realized_pnl_usd": 11.19,
+      "position_usd": 222.51
     },
     {
       "ticker": "LGND",
@@ -1408,7 +1408,7 @@ window.PORTFOLIO_CTR = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -3.96,
-      "position_usd": 222.32
+      "position_usd": 222.51
     },
     {
       "ticker": "MVBF",
@@ -1465,8 +1465,8 @@ window.PORTFOLIO_CTR = {
       "close_reason": "trail_stop",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": 8.09,
-      "position_usd": 222.32
+      "realized_pnl_usd": 8.1,
+      "position_usd": 222.51
     },
     {
       "ticker": "UTMD",
@@ -1523,8 +1523,8 @@ window.PORTFOLIO_CTR = {
       "close_reason": "trail_stop",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": 13.23,
-      "position_usd": 222.32
+      "realized_pnl_usd": 13.24,
+      "position_usd": 222.51
     },
     {
       "ticker": "LGND",
@@ -1561,7 +1561,7 @@ window.PORTFOLIO_CTR = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -3.97,
-      "position_usd": 222.98
+      "position_usd": 223.17
     },
     {
       "ticker": "MVBF",
@@ -1612,7 +1612,7 @@ window.PORTFOLIO_CTR = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": 8.12,
-      "position_usd": 222.98
+      "position_usd": 223.17
     },
     {
       "ticker": "SKWD",
@@ -1670,7 +1670,7 @@ window.PORTFOLIO_CTR = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": 7.36,
-      "position_usd": 222.98
+      "position_usd": 223.17
     },
     {
       "ticker": "PFIS",
@@ -1728,7 +1728,7 @@ window.PORTFOLIO_CTR = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -7.07,
-      "position_usd": 222.98
+      "position_usd": 223.17
     },
     {
       "ticker": "ITIC",
@@ -1771,8 +1771,8 @@ window.PORTFOLIO_CTR = {
       "close_reason": "trail_stop",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": 12.44,
-      "position_usd": 227.04
+      "realized_pnl_usd": 12.45,
+      "position_usd": 227.23
     },
     {
       "ticker": "TCBK",
@@ -1809,7 +1809,7 @@ window.PORTFOLIO_CTR = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -0.11,
-      "position_usd": 227.04
+      "position_usd": 227.23
     },
     {
       "ticker": "STRS",
@@ -1846,7 +1846,7 @@ window.PORTFOLIO_CTR = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -0.32,
-      "position_usd": 227.04
+      "position_usd": 227.23
     },
     {
       "ticker": "SMPL",
@@ -1903,8 +1903,8 @@ window.PORTFOLIO_CTR = {
       "close_reason": "trail_stop",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": 22.25,
-      "position_usd": 227.04
+      "realized_pnl_usd": 22.27,
+      "position_usd": 227.23
     }
   ],
   "_note": "c-trail 变体:移动止损(初始-4%/棘轮4%/最多10天)+ 跳空过滤 1.5%(信号同 c)",
@@ -1912,12 +1912,12 @@ window.PORTFOLIO_CTR = {
     "total_trades": 40,
     "win_trades": 24,
     "win_rate": 60.0,
-    "total_realized_pnl_usd": 304.99,
+    "total_realized_pnl_usd": 306.91,
     "open_unrealized_pnl_usd": 0.0,
-    "portfolio_value": 2304.99,
+    "portfolio_value": 2306.91,
     "total_commission_usd": 80.0,
     "skipped_gap": 12,
     "skipped_zero_shares": 1,
-    "updated_at": "2026-12-18"
+    "updated_at": "2026-12-21"
   }
 };

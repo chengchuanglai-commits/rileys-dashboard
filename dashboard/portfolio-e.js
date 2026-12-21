@@ -863,34 +863,34 @@ window.PORTFOLIO_E = {
       "vix": 19.49,
       "daily_prices": {
         "2026-06-24": {
-          "open": 17.22,
-          "high": 17.46,
-          "low": 16.68,
-          "close": 16.91,
-          "pnl_pct": 0.53
+          "open": 17.06,
+          "high": 17.3,
+          "low": 16.53,
+          "close": 16.75,
+          "pnl_pct": 1.47
         },
         "2026-06-25": {
-          "open": 17.04,
-          "high": 17.3,
-          "low": 16.76,
-          "close": 17.01,
-          "pnl_pct": -0.06
+          "open": 16.88,
+          "high": 17.14,
+          "low": 16.61,
+          "close": 16.85,
+          "pnl_pct": 0.88
         },
         "2026-06-26": {
-          "open": 16.83,
-          "high": 17.27,
-          "low": 16.66,
-          "close": 16.96,
-          "pnl_pct": 0.24
+          "open": 16.68,
+          "high": 17.11,
+          "low": 16.51,
+          "close": 16.8,
+          "pnl_pct": 1.18
         }
       },
       "close_date": "2026-06-26",
-      "close_price": 16.96,
-      "final_pnl_pct": 0.24,
+      "close_price": 16.8,
+      "final_pnl_pct": 1.18,
       "close_reason": "max_hold",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": -0.82
+      "realized_pnl_usd": 3.82
     },
     {
       "ticker": "SWBI",
@@ -1712,15 +1712,15 @@ window.PORTFOLIO_E = {
   "_note": "Plan E 智能市场适应：VIX自适应仓位+方向过滤，规则来自 Livermore/Jones/Druckenmiller/Minervini / IBKR佣金$0.005/股min$1",
   "stats": {
     "total_trades": 39,
-    "win_trades": 23,
-    "win_rate": 59.0,
-    "total_realized_pnl_usd": 436.65,
+    "win_trades": 24,
+    "win_rate": 61.5,
+    "total_realized_pnl_usd": 441.29,
     "open_unrealized_pnl_usd": 8.22,
-    "portfolio_value": 2444.87,
+    "portfolio_value": 2449.51,
     "total_commission_usd": 78.0,
     "skipped_fear": 0,
     "skipped_direction": 5,
     "skipped_gap": 7,
-    "updated_at": "2026-12-18"
+    "updated_at": "2026-12-21"
   }
 };
