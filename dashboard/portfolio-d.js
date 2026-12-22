@@ -205,27 +205,27 @@ window.PORTFOLIO_D = {
       "max_hold_date": "2026-06-05",
       "daily_prices": {
         "2026-06-04": {
-          "open": 103.58,
-          "high": 108.92,
-          "low": 102.61,
-          "close": 107.05,
-          "pnl_pct": 1.21
+          "open": 103.24,
+          "high": 108.55,
+          "low": 102.27,
+          "close": 106.7,
+          "pnl_pct": 1.53
         },
         "2026-06-05": {
-          "open": 103.45,
-          "high": 104.3,
-          "low": 96.91,
-          "close": 97.73,
-          "pnl_pct": 9.81
+          "open": 103.11,
+          "high": 103.95,
+          "low": 96.59,
+          "close": 97.41,
+          "pnl_pct": 10.11
         }
       },
       "close_date": "2026-06-05",
-      "close_price": 97.73,
-      "final_pnl_pct": 9.81,
+      "close_price": 97.41,
+      "final_pnl_pct": 10.11,
       "close_reason": "max_hold",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": 40.52
+      "realized_pnl_usd": 41.82
     },
     {
       "ticker": "LRCX",
@@ -1436,19 +1436,19 @@ window.PORTFOLIO_D = {
           "close": 54.88,
           "pnl_pct": 0.22
         },
-        "2026-12-21": {
-          "close": 44.65,
-          "pnl_pct": 18.82
+        "2026-12-22": {
+          "close": 44.63,
+          "pnl_pct": 18.85
         }
       },
       "gap_checked": true,
-      "day1_open": 44.46,
-      "day1_gap_pct": -19.16,
-      "close_date": "2026-12-21",
-      "close_price": 44.65,
-      "final_pnl_pct": 18.82,
+      "day1_open": 44.32,
+      "day1_gap_pct": -19.42,
+      "close_date": "2026-12-22",
+      "close_price": 44.63,
+      "final_pnl_pct": 18.85,
       "close_reason": "take_profit",
-      "realized_pnl_usd": 94.09
+      "realized_pnl_usd": 94.27
     }
   ],
   "_note": "Plan D 模拟盘：TP +15% / SL -3% / 最大2交易日 / 不利跳空>1%过滤 / IBKR佣金$0.005/股min$1",
@@ -1456,10 +1456,10 @@ window.PORTFOLIO_D = {
     "total_trades": 41,
     "win_trades": 25,
     "win_rate": 61.0,
-    "total_realized_pnl_usd": 494.78,
+    "total_realized_pnl_usd": 496.26,
     "open_unrealized_pnl_usd": 0,
-    "portfolio_value": 2494.78,
+    "portfolio_value": 2496.26,
     "skipped_gap": 11,
-    "updated_at": "2026-12-22"
+    "updated_at": "2026-12-23"
   }
 };
