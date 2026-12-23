@@ -1362,19 +1362,19 @@ window.PORTFOLIO_D = {
       "stop_loss": 28.38,
       "max_hold_date": "2026-06-11",
       "daily_prices": {
-        "2026-12-21": {
-          "close": 16.9,
-          "pnl_pct": 38.66
+        "2026-12-22": {
+          "close": 17.36,
+          "pnl_pct": 36.99
         }
       },
       "gap_checked": true,
-      "day1_open": 17.79,
-      "day1_gap_pct": -35.43,
-      "close_date": "2026-12-21",
-      "close_price": 16.9,
-      "final_pnl_pct": 38.66,
+      "day1_open": 17.36,
+      "day1_gap_pct": -36.99,
+      "close_date": "2026-12-22",
+      "close_price": 17.36,
+      "final_pnl_pct": 36.99,
       "close_reason": "take_profit",
-      "realized_pnl_usd": 193.28
+      "realized_pnl_usd": 184.94
     },
     {
       "ticker": "SRRK",
@@ -1397,19 +1397,19 @@ window.PORTFOLIO_D = {
           "close": 54.88,
           "pnl_pct": 0.22
         },
-        "2026-12-22": {
-          "close": 44.64,
-          "pnl_pct": 18.84
+        "2026-12-23": {
+          "close": 44.7,
+          "pnl_pct": 18.73
         }
       },
       "gap_checked": true,
-      "day1_open": 44.32,
-      "day1_gap_pct": -19.42,
-      "close_date": "2026-12-22",
-      "close_price": 44.64,
-      "final_pnl_pct": 18.84,
+      "day1_open": 44.68,
+      "day1_gap_pct": -18.76,
+      "close_date": "2026-12-23",
+      "close_price": 44.7,
+      "final_pnl_pct": 18.73,
       "close_reason": "take_profit",
-      "realized_pnl_usd": 94.18
+      "realized_pnl_usd": 93.64
     },
     {
       "ticker": "STRS",
@@ -1425,19 +1425,19 @@ window.PORTFOLIO_D = {
       "stop_loss": 21.56,
       "max_hold_date": "2026-07-16",
       "daily_prices": {
-        "2026-12-21": {
-          "close": 16.9,
-          "pnl_pct": 19.25
+        "2026-12-22": {
+          "close": 17.36,
+          "pnl_pct": 17.06
         }
       },
       "gap_checked": true,
-      "day1_open": 17.79,
-      "day1_gap_pct": -15.0,
-      "close_date": "2026-12-21",
-      "close_price": 16.9,
-      "final_pnl_pct": 19.25,
+      "day1_open": 17.36,
+      "day1_gap_pct": -17.06,
+      "close_date": "2026-12-22",
+      "close_price": 17.36,
+      "final_pnl_pct": 17.06,
       "close_reason": "take_profit",
-      "realized_pnl_usd": 96.27
+      "realized_pnl_usd": 85.28
     }
   ],
   "_note": "Plan D 模拟盘：TP +15% / SL -3% / 最大2交易日 / 不利跳空>1%过滤 / IBKR佣金$0.005/股min$1",
@@ -1445,10 +1445,10 @@ window.PORTFOLIO_D = {
     "total_trades": 41,
     "win_trades": 25,
     "win_rate": 61.0,
-    "total_realized_pnl_usd": 709.41,
+    "total_realized_pnl_usd": 689.54,
     "open_unrealized_pnl_usd": 0,
-    "portfolio_value": 2709.41,
+    "portfolio_value": 2689.54,
     "skipped_gap": 11,
-    "updated_at": "2026-12-23"
+    "updated_at": "2026-12-24"
   }
 };

@@ -2149,16 +2149,16 @@ window.PORTFOLIO_B = {
       "stop_loss": 28.65,
       "max_hold_date": "2026-06-16",
       "daily_prices": {
-        "2026-12-21": {
-          "close": 16.9,
-          "pnl_pct": 38.66
+        "2026-12-22": {
+          "close": 17.36,
+          "pnl_pct": 36.99
         }
       },
-      "close_date": "2026-12-21",
-      "close_price": 16.9,
-      "final_pnl_pct": 38.66,
+      "close_date": "2026-12-22",
+      "close_price": 17.36,
+      "final_pnl_pct": 36.99,
       "close_reason": "take_profit",
-      "realized_pnl_usd": 193.28
+      "realized_pnl_usd": 184.94
     },
     {
       "ticker": "STRS",
@@ -2174,16 +2174,16 @@ window.PORTFOLIO_B = {
       "stop_loss": 21.77,
       "max_hold_date": "2026-07-21",
       "daily_prices": {
-        "2026-12-21": {
-          "close": 16.9,
-          "pnl_pct": 19.25
+        "2026-12-22": {
+          "close": 17.36,
+          "pnl_pct": 17.06
         }
       },
-      "close_date": "2026-12-21",
-      "close_price": 16.9,
-      "final_pnl_pct": 19.25,
+      "close_date": "2026-12-22",
+      "close_price": 17.36,
+      "final_pnl_pct": 17.06,
       "close_reason": "take_profit",
-      "realized_pnl_usd": 96.27
+      "realized_pnl_usd": 85.28
     }
   ],
   "_note": "Plan B 模拟盘：TP +8% / SL -4% / 最大5交易日 / IBKR佣金$0.005/股min$1",
@@ -2191,9 +2191,9 @@ window.PORTFOLIO_B = {
     "total_trades": 52,
     "win_trades": 27,
     "win_rate": 51.9,
-    "total_realized_pnl_usd": 466.11,
+    "total_realized_pnl_usd": 446.78,
     "open_unrealized_pnl_usd": 0,
-    "portfolio_value": 2466.11,
-    "updated_at": "2026-12-23"
+    "portfolio_value": 2446.78,
+    "updated_at": "2026-12-24"
   }
 };
