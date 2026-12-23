@@ -369,36 +369,6 @@ window.PORTFOLIO_D = {
       "realized_pnl_usd": -16.16
     },
     {
-      "ticker": "STRS",
-      "name": "STRS",
-      "action": "SELL",
-      "signal_date": "2026-06-09",
-      "entry_price": 27.55,
-      "allocated_usd": 500,
-      "shares": 18,
-      "actual_position_usd": 495.9,
-      "entry_commission": 1.0,
-      "take_profit": 23.42,
-      "stop_loss": 28.38,
-      "max_hold_date": "2026-06-11",
-      "daily_prices": {
-        "2026-06-10": {
-          "open": 23.42,
-          "high": 23.76,
-          "low": 23.02,
-          "close": 23.34,
-          "pnl_pct": 14.99
-        }
-      },
-      "close_date": "2026-06-10",
-      "close_price": 23.42,
-      "final_pnl_pct": 14.99,
-      "close_reason": "take_profit",
-      "exit_commission": 1.0,
-      "commission_total": 2.0,
-      "realized_pnl_usd": 72.34
-    },
-    {
       "ticker": "PBHC",
       "name": "PBHC",
       "action": "SELL",
@@ -1342,43 +1312,6 @@ window.PORTFOLIO_D = {
       "realized_pnl_usd": -7.67
     },
     {
-      "ticker": "STRS",
-      "name": "STRS",
-      "action": "SELL",
-      "signal_date": "2026-07-14",
-      "entry_price": 20.93,
-      "allocated_usd": 500,
-      "shares": 23,
-      "actual_position_usd": 481.39,
-      "entry_commission": 1.0,
-      "take_profit": 17.79,
-      "stop_loss": 21.56,
-      "max_hold_date": "2026-07-16",
-      "daily_prices": {
-        "2026-07-15": {
-          "open": 20.66,
-          "high": 21.29,
-          "low": 20.15,
-          "close": 20.7,
-          "pnl_pct": 1.1
-        },
-        "2026-07-16": {
-          "open": 20.79,
-          "high": 21.0,
-          "low": 20.21,
-          "close": 20.67,
-          "pnl_pct": 1.24
-        }
-      },
-      "close_date": "2026-07-16",
-      "close_price": 20.67,
-      "final_pnl_pct": 1.24,
-      "close_reason": "max_hold",
-      "exit_commission": 1.0,
-      "commission_total": 2.0,
-      "realized_pnl_usd": 3.97
-    },
-    {
       "ticker": "SMPL",
       "name": "SMPL",
       "action": "SELL",
@@ -1416,6 +1349,34 @@ window.PORTFOLIO_D = {
       "realized_pnl_usd": 48.78
     },
     {
+      "ticker": "STRS",
+      "name": "STRS",
+      "action": "SELL",
+      "signal_date": "2026-06-09",
+      "entry_price": 27.55,
+      "allocated_usd": 500,
+      "shares": 18,
+      "actual_position_usd": 495.9,
+      "entry_commission": 1.0,
+      "take_profit": 23.42,
+      "stop_loss": 28.38,
+      "max_hold_date": "2026-06-11",
+      "daily_prices": {
+        "2026-12-21": {
+          "close": 16.9,
+          "pnl_pct": 38.66
+        }
+      },
+      "gap_checked": true,
+      "day1_open": 17.79,
+      "day1_gap_pct": -35.43,
+      "close_date": "2026-12-21",
+      "close_price": 16.9,
+      "final_pnl_pct": 38.66,
+      "close_reason": "take_profit",
+      "realized_pnl_usd": 193.28
+    },
+    {
       "ticker": "SRRK",
       "name": "SRRK",
       "action": "SELL",
@@ -1437,18 +1398,46 @@ window.PORTFOLIO_D = {
           "pnl_pct": 0.22
         },
         "2026-12-22": {
-          "close": 44.63,
-          "pnl_pct": 18.85
+          "close": 44.64,
+          "pnl_pct": 18.84
         }
       },
       "gap_checked": true,
       "day1_open": 44.32,
       "day1_gap_pct": -19.42,
       "close_date": "2026-12-22",
-      "close_price": 44.63,
-      "final_pnl_pct": 18.85,
+      "close_price": 44.64,
+      "final_pnl_pct": 18.84,
       "close_reason": "take_profit",
-      "realized_pnl_usd": 94.27
+      "realized_pnl_usd": 94.18
+    },
+    {
+      "ticker": "STRS",
+      "name": "STRS",
+      "action": "SELL",
+      "signal_date": "2026-07-14",
+      "entry_price": 20.93,
+      "allocated_usd": 500,
+      "shares": 23,
+      "actual_position_usd": 481.39,
+      "entry_commission": 1.0,
+      "take_profit": 17.79,
+      "stop_loss": 21.56,
+      "max_hold_date": "2026-07-16",
+      "daily_prices": {
+        "2026-12-21": {
+          "close": 16.9,
+          "pnl_pct": 19.25
+        }
+      },
+      "gap_checked": true,
+      "day1_open": 17.79,
+      "day1_gap_pct": -15.0,
+      "close_date": "2026-12-21",
+      "close_price": 16.9,
+      "final_pnl_pct": 19.25,
+      "close_reason": "take_profit",
+      "realized_pnl_usd": 96.27
     }
   ],
   "_note": "Plan D 模拟盘：TP +15% / SL -3% / 最大2交易日 / 不利跳空>1%过滤 / IBKR佣金$0.005/股min$1",
@@ -1456,9 +1445,9 @@ window.PORTFOLIO_D = {
     "total_trades": 41,
     "win_trades": 25,
     "win_rate": 61.0,
-    "total_realized_pnl_usd": 496.26,
+    "total_realized_pnl_usd": 709.41,
     "open_unrealized_pnl_usd": 0,
-    "portfolio_value": 2496.26,
+    "portfolio_value": 2709.41,
     "skipped_gap": 11,
     "updated_at": "2026-12-23"
   }
