@@ -51,10 +51,10 @@ window.QQQ_REALMONEY = {
     "value_usd": 961.22,
     "pnl_usd": -58.75,
     "pnl_pct": -5.76,
-    "usdcad": 1.4345,
-    "cost_cad_approx": 1463.15,
-    "value_cad_approx": 1378.87,
-    "pnl_cad_approx": -84.28,
-    "updated_at": "2026-12-24 19:28"
+    "usdcad": 1.4334,
+    "cost_cad_approx": 1462.02,
+    "value_cad_approx": 1377.81,
+    "pnl_cad_approx": -84.21,
+    "updated_at": "2026-12-24 23:43"
   }
 };
