@@ -1397,19 +1397,19 @@ window.PORTFOLIO_D = {
           "close": 54.88,
           "pnl_pct": 0.22
         },
-        "2026-12-23": {
-          "close": 44.98,
-          "pnl_pct": 18.22
+        "2026-12-24": {
+          "close": 44.61,
+          "pnl_pct": 18.89
         }
       },
       "gap_checked": true,
-      "day1_open": 44.68,
-      "day1_gap_pct": -18.76,
-      "close_date": "2026-12-23",
-      "close_price": 44.98,
-      "final_pnl_pct": 18.22,
+      "day1_open": 45.02,
+      "day1_gap_pct": -18.15,
+      "close_date": "2026-12-24",
+      "close_price": 44.61,
+      "final_pnl_pct": 18.89,
       "close_reason": "take_profit",
-      "realized_pnl_usd": 91.09
+      "realized_pnl_usd": 94.45
     },
     {
       "ticker": "STRS",
@@ -1445,10 +1445,10 @@ window.PORTFOLIO_D = {
     "total_trades": 41,
     "win_trades": 25,
     "win_rate": 61.0,
-    "total_realized_pnl_usd": 686.99,
+    "total_realized_pnl_usd": 690.35,
     "open_unrealized_pnl_usd": 0,
-    "portfolio_value": 2686.99,
+    "portfolio_value": 2690.35,
     "skipped_gap": 11,
-    "updated_at": "2026-12-24"
+    "updated_at": "2026-12-25"
   }
 };

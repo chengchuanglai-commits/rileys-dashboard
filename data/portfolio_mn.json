@@ -106,25 +106,25 @@
       "name": "Upland Software",
       "action": "BUY",
       "signal_date": "2026-05-21",
-      "entry_price": 16.9,
+      "entry_price": 16.69,
       "allocated_usd": 500,
-      "shares": 29.5858,
+      "shares": 29.9581,
       "actual_position_usd": 500.0,
       "entry_commission": 1.0,
-      "take_profit": 19.43,
-      "stop_loss": 16.56,
+      "take_profit": 19.19,
+      "stop_loss": 16.36,
       "max_hold_date": "2026-05-25",
       "daily_prices": {
         "2026-05-22": {
-          "open": 16.94,
-          "high": 17.21,
-          "low": 16.84,
-          "close": 17.03,
-          "pnl_pct": 0.77
+          "open": 16.72,
+          "high": 16.99,
+          "low": 16.63,
+          "close": 16.82,
+          "pnl_pct": 0.78
         }
       },
       "position_usd": 200.91,
-      "unrealized_pnl_usd": 1.55
+      "unrealized_pnl_usd": 1.57
     },
     {
       "ticker": "QCOM",
@@ -6153,12 +6153,12 @@
     "win_trades": 45,
     "win_rate": 25.6,
     "total_realized_pnl_usd": -43.39,
-    "open_unrealized_pnl_usd": 44.2,
-    "portfolio_value": 2000.81,
+    "open_unrealized_pnl_usd": 44.22,
+    "portfolio_value": 2000.83,
     "total_commission_usd": 352.0,
     "skipped_gap": 72,
     "skipped_zero_shares": 0,
     "skipped_no_cash": 254,
-    "updated_at": "2026-12-23"
+    "updated_at": "2026-12-24"
   }
 }

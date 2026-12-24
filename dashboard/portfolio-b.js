@@ -2194,6 +2194,6 @@ window.PORTFOLIO_B = {
     "total_realized_pnl_usd": 446.78,
     "open_unrealized_pnl_usd": 0,
     "portfolio_value": 2446.78,
-    "updated_at": "2026-12-24"
+    "updated_at": "2026-12-25"
   }
 };
