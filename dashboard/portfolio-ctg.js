@@ -1625,6 +1625,6 @@ window.PORTFOLIO_CTG = {
     "total_commission_usd": 70.0,
     "skipped_gap": 15,
     "skipped_zero_shares": 1,
-    "updated_at": "2026-12-24"
+    "updated_at": "2026-12-25"
   }
 };

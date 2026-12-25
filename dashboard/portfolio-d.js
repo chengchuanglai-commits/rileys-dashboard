@@ -1449,6 +1449,6 @@ window.PORTFOLIO_D = {
     "open_unrealized_pnl_usd": 0,
     "portfolio_value": 2690.35,
     "skipped_gap": 11,
-    "updated_at": "2026-12-25"
+    "updated_at": "2026-12-26"
   }
 };

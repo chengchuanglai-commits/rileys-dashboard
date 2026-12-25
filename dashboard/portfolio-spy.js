@@ -27,7 +27,7 @@ window.PORTFOLIO_SPY = {
     "portfolio_value": 1988.85,
     "total_return_pct": -0.56,
     "total_commission_usd": 1.0,
-    "updated_at": "2026-12-24"
+    "updated_at": "2026-12-25"
   },
   "_note": "SPY 买入持有基准：$2000 在起始日买入 SPY 持有至今。衡量各策略有没有跑赢大盘。收益全为未实现(总收益口径)。"
 };

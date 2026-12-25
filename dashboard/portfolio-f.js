@@ -1703,6 +1703,6 @@ window.PORTFOLIO_F = {
     "total_commission_usd": 88.0,
     "skipped_gap": 10,
     "skipped_zero_shares": 7,
-    "updated_at": "2026-12-24"
+    "updated_at": "2026-12-25"
   }
 };
