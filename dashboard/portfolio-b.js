@@ -16,6 +16,36 @@ window.PORTFOLIO_B = {
       "stop_loss": 12.85,
       "max_hold_date": "2026-06-16",
       "daily_prices": {}
+    },
+    {
+      "ticker": "STRS",
+      "name": "STRS",
+      "action": "SELL",
+      "signal_date": "2026-06-09",
+      "entry_price": 27.55,
+      "allocated_usd": 500,
+      "shares": 18,
+      "actual_position_usd": 495.9,
+      "entry_commission": 1.0,
+      "take_profit": 25.35,
+      "stop_loss": 28.65,
+      "max_hold_date": "2026-06-16",
+      "daily_prices": {}
+    },
+    {
+      "ticker": "STRS",
+      "name": "STRS",
+      "action": "SELL",
+      "signal_date": "2026-07-14",
+      "entry_price": 20.93,
+      "allocated_usd": 500,
+      "shares": 23,
+      "actual_position_usd": 481.39,
+      "entry_commission": 1.0,
+      "take_profit": 19.26,
+      "stop_loss": 21.77,
+      "max_hold_date": "2026-07-21",
+      "daily_prices": {}
     }
   ],
   "closed_positions": [
@@ -2134,66 +2164,16 @@ window.PORTFOLIO_B = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": 37.62
-    },
-    {
-      "ticker": "STRS",
-      "name": "STRS",
-      "action": "SELL",
-      "signal_date": "2026-06-09",
-      "entry_price": 27.55,
-      "allocated_usd": 500,
-      "shares": 18,
-      "actual_position_usd": 495.9,
-      "entry_commission": 1.0,
-      "take_profit": 25.35,
-      "stop_loss": 28.65,
-      "max_hold_date": "2026-06-16",
-      "daily_prices": {
-        "2026-12-22": {
-          "close": 17.36,
-          "pnl_pct": 36.99
-        }
-      },
-      "close_date": "2026-12-22",
-      "close_price": 17.36,
-      "final_pnl_pct": 36.99,
-      "close_reason": "take_profit",
-      "realized_pnl_usd": 184.94
-    },
-    {
-      "ticker": "STRS",
-      "name": "STRS",
-      "action": "SELL",
-      "signal_date": "2026-07-14",
-      "entry_price": 20.93,
-      "allocated_usd": 500,
-      "shares": 23,
-      "actual_position_usd": 481.39,
-      "entry_commission": 1.0,
-      "take_profit": 19.26,
-      "stop_loss": 21.77,
-      "max_hold_date": "2026-07-21",
-      "daily_prices": {
-        "2026-12-22": {
-          "close": 17.36,
-          "pnl_pct": 17.06
-        }
-      },
-      "close_date": "2026-12-22",
-      "close_price": 17.36,
-      "final_pnl_pct": 17.06,
-      "close_reason": "take_profit",
-      "realized_pnl_usd": 85.28
     }
   ],
   "_note": "Plan B 模拟盘：TP +8% / SL -4% / 最大5交易日 / IBKR佣金$0.005/股min$1",
   "stats": {
-    "total_trades": 52,
-    "win_trades": 27,
-    "win_rate": 51.9,
-    "total_realized_pnl_usd": 446.78,
+    "total_trades": 50,
+    "win_trades": 25,
+    "win_rate": 50.0,
+    "total_realized_pnl_usd": 176.56,
     "open_unrealized_pnl_usd": 0,
-    "portfolio_value": 2446.78,
-    "updated_at": "2026-12-30"
+    "portfolio_value": 2176.56,
+    "updated_at": "2026-12-31"
   }
 };
