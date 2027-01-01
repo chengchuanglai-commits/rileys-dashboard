@@ -33,27 +33,27 @@
         "shares": 1.0,
         "avg_price_usd": 721.46,
         "cost_usd": 721.46,
-        "now_usd": NaN,
-        "value_usd": NaN,
-        "pnl_usd": NaN
+        "now_usd": 662.52,
+        "value_usd": 662.52,
+        "pnl_usd": -58.94
       },
       "QQQM": {
         "shares": 1,
         "avg_price_usd": 298.51,
         "cost_usd": 298.51,
-        "now_usd": NaN,
-        "value_usd": NaN,
-        "pnl_usd": NaN
+        "now_usd": 272.84,
+        "value_usd": 272.84,
+        "pnl_usd": -25.67
       }
     },
     "cost_usd": 1019.97,
-    "value_usd": NaN,
-    "pnl_usd": NaN,
-    "pnl_pct": NaN,
+    "value_usd": 935.36,
+    "pnl_usd": -84.61,
+    "pnl_pct": -8.3,
     "usdcad": 1.4464,
     "cost_cad_approx": 1475.28,
-    "value_cad_approx": NaN,
-    "pnl_cad_approx": NaN,
-    "updated_at": "2027-01-01 01:33"
+    "value_cad_approx": 1352.9,
+    "pnl_cad_approx": -122.38,
+    "updated_at": "2027-01-01 20:43"
   }
 }

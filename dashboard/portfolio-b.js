@@ -427,21 +427,28 @@ window.PORTFOLIO_B = {
       "max_hold_date": "2026-06-15",
       "daily_prices": {
         "2026-06-09": {
-          "open": 38.98,
-          "high": 40.47,
-          "low": 38.92,
-          "close": 39.25,
-          "pnl_pct": 0.2
+          "open": 38.71,
+          "high": 40.18,
+          "low": 38.65,
+          "close": 38.98,
+          "pnl_pct": 0.89
         },
         "2026-06-10": {
-          "open": 39.55,
-          "high": 41.02,
-          "low": 38.81,
-          "close": 40.89,
+          "open": 39.27,
+          "high": 40.73,
+          "low": 38.53,
+          "close": 40.61,
+          "pnl_pct": -3.25
+        },
+        "2026-06-11": {
+          "open": 40.61,
+          "high": 41.23,
+          "low": 40.34,
+          "close": 40.61,
           "pnl_pct": -3.99
         }
       },
-      "close_date": "2026-06-10",
+      "close_date": "2026-06-11",
       "close_price": 40.9,
       "final_pnl_pct": -3.99,
       "close_reason": "stop_loss",
@@ -751,41 +758,41 @@ window.PORTFOLIO_B = {
       "max_hold_date": "2026-06-23",
       "daily_prices": {
         "2026-06-17": {
-          "open": 36.29,
-          "high": 36.3,
-          "low": 35.53,
-          "close": 35.65,
-          "pnl_pct": 3.75
+          "open": 35.92,
+          "high": 35.93,
+          "low": 35.18,
+          "close": 35.29,
+          "pnl_pct": 4.72
         },
         "2026-06-18": {
-          "open": 35.84,
-          "high": 36.37,
-          "low": 35.33,
-          "close": 36.32,
-          "pnl_pct": 1.94
+          "open": 35.48,
+          "high": 36.0,
+          "low": 34.97,
+          "close": 35.95,
+          "pnl_pct": 2.94
         },
         "2026-06-22": {
-          "open": 36.25,
-          "high": 36.85,
-          "low": 36.06,
-          "close": 36.74,
-          "pnl_pct": 0.81
+          "open": 35.89,
+          "high": 36.48,
+          "low": 35.7,
+          "close": 36.37,
+          "pnl_pct": 1.81
         },
         "2026-06-23": {
-          "open": 37.1,
-          "high": 38.04,
-          "low": 36.94,
-          "close": 38.02,
-          "pnl_pct": -2.65
+          "open": 36.73,
+          "high": 37.66,
+          "low": 36.57,
+          "close": 37.64,
+          "pnl_pct": -1.62
         }
       },
       "close_date": "2026-06-23",
-      "close_price": 38.02,
-      "final_pnl_pct": -2.65,
+      "close_price": 37.64,
+      "final_pnl_pct": -1.62,
       "close_reason": "max_hold",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": -14.76
+      "realized_pnl_usd": -9.8
     },
     {
       "ticker": "TWST",
@@ -2171,9 +2178,9 @@ window.PORTFOLIO_B = {
     "total_trades": 50,
     "win_trades": 25,
     "win_rate": 50.0,
-    "total_realized_pnl_usd": 176.56,
+    "total_realized_pnl_usd": 181.52,
     "open_unrealized_pnl_usd": 0,
-    "portfolio_value": 2176.56,
-    "updated_at": "2027-01-01"
+    "portfolio_value": 2181.52,
+    "updated_at": "2027-01-02"
   }
 };

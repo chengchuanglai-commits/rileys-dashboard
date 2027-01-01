@@ -4,7 +4,7 @@ window.PORTFOLIO_SPY = {
   "benchmark": "SPY 买入持有",
   "start_date": "2026-05-26",
   "start_price": 744.38,
-  "current_price": NaN,
+  "current_price": 723.41,
   "current_date": "2026-12-31",
   "open_positions": [
     {
@@ -23,9 +23,9 @@ window.PORTFOLIO_SPY = {
     "win_trades": 0,
     "win_rate": 0,
     "total_realized_pnl_usd": 0,
-    "open_unrealized_pnl_usd": NaN,
-    "portfolio_value": NaN,
-    "total_return_pct": NaN,
+    "open_unrealized_pnl_usd": -56.34,
+    "portfolio_value": 1943.66,
+    "total_return_pct": -2.82,
     "total_commission_usd": 1.0,
     "updated_at": "2027-01-01"
   },

@@ -55,7 +55,7 @@ window.PORTFOLIO_CH = {
           "pnl_pct": 0.22
         }
       },
-      "position_usd": 212.56,
+      "position_usd": 212.78,
       "unrealized_pnl_usd": 0.47
     },
     {
@@ -71,7 +71,7 @@ window.PORTFOLIO_CH = {
       "max_hold_date": "2026-07-14",
       "day1_open": null,
       "daily_prices": {},
-      "position_usd": 216.76,
+      "position_usd": 216.97,
       "unrealized_pnl_usd": 0.0
     }
   ],
@@ -385,13 +385,13 @@ window.PORTFOLIO_CH = {
       "actual_position_usd": 471.96,
       "entry_commission": 1.0,
       "max_hold_date": "2026-06-09",
-      "day1_open": 38.98,
+      "day1_open": 38.71,
       "daily_prices": {
         "2026-06-09": {
-          "open": 38.98,
-          "high": 40.47,
-          "low": 38.92,
-          "close": 39.25,
+          "open": 38.71,
+          "high": 40.18,
+          "low": 38.65,
+          "close": 38.98,
           "pnl_pct": -2.01
         }
       },
@@ -600,30 +600,30 @@ window.PORTFOLIO_CH = {
       "actual_position_usd": 481.52,
       "entry_commission": 1.0,
       "max_hold_date": "2026-06-18",
-      "day1_open": 36.29,
+      "day1_open": 35.92,
       "daily_prices": {
         "2026-06-17": {
-          "open": 36.29,
-          "high": 36.3,
-          "low": 35.53,
-          "close": 35.65,
-          "pnl_pct": 3.75
+          "open": 35.92,
+          "high": 35.93,
+          "low": 35.18,
+          "close": 35.29,
+          "pnl_pct": 4.72
         },
         "2026-06-18": {
-          "open": 35.84,
-          "high": 36.37,
-          "low": 35.33,
-          "close": 36.32,
-          "pnl_pct": 1.94
+          "open": 35.48,
+          "high": 36.0,
+          "low": 34.97,
+          "close": 35.95,
+          "pnl_pct": 2.94
         }
       },
       "close_date": "2026-06-18",
-      "close_price": 36.32,
-      "final_pnl_pct": 1.94,
+      "close_price": 35.95,
+      "final_pnl_pct": 2.94,
       "close_reason": "max_hold",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": 4.03,
+      "realized_pnl_usd": 6.11,
       "position_usd": 207.86
     },
     {
@@ -653,8 +653,8 @@ window.PORTFOLIO_CH = {
       "close_reason": "max_hold",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": -2.42,
-      "position_usd": 208.98
+      "realized_pnl_usd": -2.43,
+      "position_usd": 209.19
     },
     {
       "ticker": "WSBC",
@@ -691,7 +691,7 @@ window.PORTFOLIO_CH = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -1.38,
-      "position_usd": 208.98
+      "position_usd": 209.19
     },
     {
       "ticker": "SWBI",
@@ -720,8 +720,8 @@ window.PORTFOLIO_CH = {
       "close_reason": "stop_loss",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": -4.15,
-      "position_usd": 208.74
+      "realized_pnl_usd": -4.16,
+      "position_usd": 208.95
     },
     {
       "ticker": "SNEX",
@@ -750,8 +750,8 @@ window.PORTFOLIO_CH = {
       "close_reason": "take_profit",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": 31.31,
-      "position_usd": 208.74
+      "realized_pnl_usd": 31.34,
+      "position_usd": 208.95
     },
     {
       "ticker": "WSBC",
@@ -788,7 +788,7 @@ window.PORTFOLIO_CH = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -4.2,
-      "position_usd": 208.74
+      "position_usd": 208.95
     },
     {
       "ticker": "HOFT",
@@ -825,7 +825,7 @@ window.PORTFOLIO_CH = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": 1.86,
-      "position_usd": 211.32
+      "position_usd": 211.53
     },
     {
       "ticker": "SWBI",
@@ -861,8 +861,8 @@ window.PORTFOLIO_CH = {
       "close_reason": "max_hold",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": 23.28,
-      "position_usd": 210.9
+      "realized_pnl_usd": 23.31,
+      "position_usd": 211.11
     },
     {
       "ticker": "OBT",
@@ -899,7 +899,7 @@ window.PORTFOLIO_CH = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -4.22,
-      "position_usd": 210.9
+      "position_usd": 211.11
     },
     {
       "ticker": "TRVI",
@@ -928,8 +928,8 @@ window.PORTFOLIO_CH = {
       "close_reason": "stop_loss",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": -4.28,
-      "position_usd": 212.99
+      "realized_pnl_usd": -4.29,
+      "position_usd": 213.2
     },
     {
       "ticker": "MVBF",
@@ -958,8 +958,8 @@ window.PORTFOLIO_CH = {
       "close_reason": "max_hold",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": 9.27,
-      "position_usd": 212.56
+      "realized_pnl_usd": 9.28,
+      "position_usd": 212.78
     },
     {
       "ticker": "DGII",
@@ -989,7 +989,7 @@ window.PORTFOLIO_CH = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": 2.57,
-      "position_usd": 212.56
+      "position_usd": 212.78
     },
     {
       "ticker": "LGND",
@@ -1026,7 +1026,7 @@ window.PORTFOLIO_CH = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": 0.09,
-      "position_usd": 212.56
+      "position_usd": 212.78
     },
     {
       "ticker": "MVBF",
@@ -1063,7 +1063,7 @@ window.PORTFOLIO_CH = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": 8.38,
-      "position_usd": 212.56
+      "position_usd": 212.78
     },
     {
       "ticker": "UTMD",
@@ -1099,8 +1099,8 @@ window.PORTFOLIO_CH = {
       "close_reason": "max_hold",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": 11.82,
-      "position_usd": 212.56
+      "realized_pnl_usd": 11.83,
+      "position_usd": 212.78
     },
     {
       "ticker": "LGND",
@@ -1136,8 +1136,8 @@ window.PORTFOLIO_CH = {
       "close_reason": "stop_loss",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": -4.27,
-      "position_usd": 213.75
+      "realized_pnl_usd": -4.28,
+      "position_usd": 213.96
     },
     {
       "ticker": "MVBF",
@@ -1173,8 +1173,8 @@ window.PORTFOLIO_CH = {
       "close_reason": "max_hold",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": 12.78,
-      "position_usd": 213.75
+      "realized_pnl_usd": 12.79,
+      "position_usd": 213.96
     },
     {
       "ticker": "SKWD",
@@ -1211,7 +1211,7 @@ window.PORTFOLIO_CH = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": 2.19,
-      "position_usd": 216.63
+      "position_usd": 216.84
     },
     {
       "ticker": "PFIS",
@@ -1248,7 +1248,7 @@ window.PORTFOLIO_CH = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -0.89,
-      "position_usd": 216.63
+      "position_usd": 216.84
     },
     {
       "ticker": "ITIC",
@@ -1284,8 +1284,8 @@ window.PORTFOLIO_CH = {
       "close_reason": "max_hold",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": 18.25,
-      "position_usd": 216.76
+      "realized_pnl_usd": 18.27,
+      "position_usd": 216.97
     },
     {
       "ticker": "TCBK",
@@ -1322,7 +1322,7 @@ window.PORTFOLIO_CH = {
       "exit_commission": 1.0,
       "commission_total": 2.0,
       "realized_pnl_usd": -2.56,
-      "position_usd": 216.76
+      "position_usd": 216.97
     },
     {
       "ticker": "SMPL",
@@ -1358,8 +1358,8 @@ window.PORTFOLIO_CH = {
       "close_reason": "max_hold",
       "exit_commission": 1.0,
       "commission_total": 2.0,
-      "realized_pnl_usd": 22.47,
-      "position_usd": 218.58
+      "realized_pnl_usd": 22.49,
+      "position_usd": 218.8
     }
   ],
   "_note": "c-H 变体:Plan H 出场(TP15/SL2/2天)+ 跳空过滤 1.5%(信号同 c)",
@@ -1367,9 +1367,9 @@ window.PORTFOLIO_CH = {
     "total_trades": 37,
     "win_trades": 20,
     "win_rate": 54.1,
-    "total_realized_pnl_usd": 205.74,
+    "total_realized_pnl_usd": 207.93,
     "open_unrealized_pnl_usd": 0.47,
-    "portfolio_value": 2206.21,
+    "portfolio_value": 2208.4,
     "total_commission_usd": 74.0,
     "skipped_gap": 12,
     "skipped_zero_shares": 1,
