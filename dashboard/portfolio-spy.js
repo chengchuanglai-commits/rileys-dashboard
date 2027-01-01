@@ -4,7 +4,7 @@ window.PORTFOLIO_SPY = {
   "benchmark": "SPY 买入持有",
   "start_date": "2026-05-26",
   "start_price": 744.38,
-  "current_price": 723.21,
+  "current_price": NaN,
   "current_date": "2026-12-31",
   "open_positions": [
     {
@@ -23,11 +23,11 @@ window.PORTFOLIO_SPY = {
     "win_trades": 0,
     "win_rate": 0,
     "total_realized_pnl_usd": 0,
-    "open_unrealized_pnl_usd": -56.88,
-    "portfolio_value": 1943.12,
-    "total_return_pct": -2.84,
+    "open_unrealized_pnl_usd": NaN,
+    "portfolio_value": NaN,
+    "total_return_pct": NaN,
     "total_commission_usd": 1.0,
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-01"
   },
   "_note": "SPY 买入持有基准：$2000 在起始日买入 SPY 持有至今。衡量各策略有没有跑赢大盘。收益全为未实现(总收益口径)。"
 };
